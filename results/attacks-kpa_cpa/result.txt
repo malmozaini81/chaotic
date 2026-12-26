@@ -1,0 +1,157 @@
+PS C:\Users\x\Desktop\test\server\evaluate> .\kpa.ps1 -Directory C:\Users\x\Desktop\test\server\output\attacks-kpa_cpa\per        
+==================================================
+20261223-234636-.jpg.enc
+==================================================
+
+=== Known-Plaintext Attack (KPA) ===
+Tested bytes: 779602
+Recovered bytes: 0.4003%
+Exact recovery: False
+
+=== Chosen-Plaintext Attack (CPA) ===
+
+Chosen plaintext: Black
+Tested bytes: 779602
+Recovered bytes: 0.3931%
+Exact recovery: False
+
+Chosen plaintext: White
+Tested bytes: 779602
+Recovered bytes: 0.3901%
+Exact recovery: False
+
+Chosen plaintext: One-white
+Tested bytes: 779602
+Recovered bytes: 0.3821%
+Exact recovery: False
+
+==================================================
+20261223-234820-.jpg.enc
+==================================================
+
+=== Known-Plaintext Attack (KPA) ===
+Tested bytes: 787626
+Recovered bytes: 0.3877%
+Exact recovery: False
+
+=== Chosen-Plaintext Attack (CPA) ===
+
+Chosen plaintext: Black
+Tested bytes: 787626
+Recovered bytes: 0.3832%
+Exact recovery: False
+
+Chosen plaintext: White
+Tested bytes: 787626
+Recovered bytes: 0.3851%
+Exact recovery: False
+
+Chosen plaintext: One-white
+Tested bytes: 787626
+Recovered bytes: 0.3879%
+Exact recovery: False
+
+==================================================
+20261223-235001-.jpg.enc
+==================================================
+
+=== Known-Plaintext Attack (KPA) ===
+Tested bytes: 800377
+Recovered bytes: 0.3877%
+Exact recovery: False
+
+=== Chosen-Plaintext Attack (CPA) ===
+
+Chosen plaintext: Black
+Tested bytes: 800377
+Recovered bytes: 0.3964%
+Exact recovery: False
+
+Chosen plaintext: White
+Tested bytes: 800377
+Recovered bytes: 0.3909%
+Exact recovery: False
+
+Chosen plaintext: One-white
+Tested bytes: 800377
+Recovered bytes: 0.3916%
+Exact recovery: False
+PS C:\Users\x\Desktop\test\server\evaluate> .\kpa.ps1 -Directory C:\Users\x\Desktop\test\server\output\attacks-kpa_cpa\sub        
+==================================================
+20261223-235311-.jpg.enc
+==================================================
+
+=== Known-Plaintext Attack (KPA) ===
+Tested bytes: 835401
+Recovered bytes: 0.3905%
+Exact recovery: False
+
+=== Chosen-Plaintext Attack (CPA) ===
+
+Chosen plaintext: Black
+Tested bytes: 835401
+Recovered bytes: 0.3963%
+Exact recovery: False
+
+Chosen plaintext: White
+Tested bytes: 835401
+Recovered bytes: 0.3957%
+Exact recovery: False
+
+Chosen plaintext: One-white
+Tested bytes: 835401
+Recovered bytes: 0.3915%
+Exact recovery: False
+
+==================================================
+20261223-235937-.jpg.enc
+==================================================
+
+=== Known-Plaintext Attack (KPA) ===
+Tested bytes: 846064
+Recovered bytes: 0.3728%
+Exact recovery: False
+
+=== Chosen-Plaintext Attack (CPA) ===
+
+Chosen plaintext: Black
+Tested bytes: 846064
+Recovered bytes: 0.3884%
+Exact recovery: False
+
+Chosen plaintext: White
+Tested bytes: 846064
+Recovered bytes: 0.3776%
+Exact recovery: False
+
+Chosen plaintext: One-white
+Tested bytes: 846064
+Recovered bytes: 0.3858%
+Exact recovery: False
+
+==================================================
+20261224-000132-.jpg.enc
+==================================================
+
+=== Known-Plaintext Attack (KPA) ===
+Tested bytes: 855952
+Recovered bytes: 0.3969%
+Exact recovery: False
+
+=== Chosen-Plaintext Attack (CPA) ===
+
+Chosen plaintext: Black
+Tested bytes: 855952
+Recovered bytes: 0.3961%
+Exact recovery: False
+
+Chosen plaintext: White
+Tested bytes: 855952
+Recovered bytes: 0.3883%
+Exact recovery: False
+
+Chosen plaintext: One-white
+Tested bytes: 855952
+Recovered bytes: 0.3938%
+Exact recovery: False
+PS C:\Users\x\Desktop\test\server\evaluate>        
