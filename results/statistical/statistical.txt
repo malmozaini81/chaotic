@@ -1,0 +1,716 @@
+
+other results:
+PS C:\Users\x\Desktop\test\server\evaluate> .\histogram-data.py --directory C:\Users\x\Desktop\test\server\output\per\            
+=== Histogram, Entropy and Chi-Square Analysis ===
+
+Original JPEGs and encrypted files are evaluated using raw bytes.
+
+Parameter              Reference value      Meaning
+----------------------------------------------------------------------------------------------------
+Chi-square             Expected: 255        Deviation from uniform byte frequencies
+Critical value         293.247835           Maximum accepted Chi-square at alpha = 0.05
+P-value                >= 0.05              Probability of an equal or greater deviation under uniformity
+Perfect uniformity     Chi-square = 0       Every byte value occurs equally often
+----------------------------------------------------------------------------------------------------
+
+Ideal entropy       : 8.000000 bits/sample
+Significance level  : 0.05
+Degrees of freedom  : 255
+Chi-square critical : 293.247835
+
+Image                              Original    Encrypted     Chi-square      P-value   Chi-Result
+-------------------------------------------------------------------------------------------------
+20261222-033459.jpg                7.966141     7.999797     268.725830     0.265457     PASS
+20261222-033531.jpg                7.964069     7.999825     227.313676     0.893173     PASS
+20261222-033608.jpg                7.965053     7.999800     265.375119     0.314634     PASS
+20261222-034045.jpg                7.966408     7.999837     228.979633     0.877812     PASS
+20261222-034117.jpg                7.964529     7.999803     242.312639     0.706006     PASS
+20261222-034151.jpg                7.965179     7.999796     262.895470     0.353636     PASS
+20261222-034605.jpg                7.966681     7.999807     276.235599     0.172393     PASS
+20261222-034656.jpg                7.967308     7.999817     260.412251     0.394558     PASS
+20261222-034735.jpg                7.965872     7.999793     270.540731     0.240707     PASS
+20261222-035027.jpg                7.966213     7.999819     257.966835     0.436297     PASS
+20261222-035105.jpg                7.965380     7.999784     280.690468     0.129075     PASS
+20261222-035150.jpg                7.967186     7.999815     255.359442     0.481882     PASS
+20261222-035854.jpg                7.964005     7.999769     265.005292     0.320319     PASS
+20261222-035935.jpg                7.964612     7.999826     218.218783     0.953952     PASS
+20261222-040034.jpg                7.965317     7.999804     262.239204     0.364284     PASS
+20261222-040809.jpg                7.965197     7.999822     237.190518     0.781734     PASS
+20261222-040844.jpg                7.964854     7.999800     257.019760     0.452753     PASS
+20261222-040921.jpg                7.963445     7.999784     257.050658     0.452214     PASS
+
+PS C:\Users\x\Desktop\test\server\evaluate> .\histogram-data.py --directory C:\Users\x\Desktop\test\server\output\sub\            
+=== Histogram, Entropy and Chi-Square Analysis ===
+
+Original JPEGs and encrypted files are evaluated using raw bytes.
+
+Parameter              Reference value      Meaning
+----------------------------------------------------------------------------------------------------
+Chi-square             Expected: 255        Deviation from uniform byte frequencies
+Critical value         293.247835           Maximum accepted Chi-square at alpha = 0.05
+P-value                >= 0.05              Probability of an equal or greater deviation under uniformity
+Perfect uniformity     Chi-square = 0       Every byte value occurs equally often
+----------------------------------------------------------------------------------------------------
+
+Ideal entropy       : 8.000000 bits/sample
+Significance level  : 0.05
+Degrees of freedom  : 255
+Chi-square critical : 293.247835
+
+Image                              Original    Encrypted     Chi-square      P-value   Chi-Result
+-------------------------------------------------------------------------------------------------
+20261222-041315.jpg                7.964997     7.999819     247.999440     0.611519     PASS
+20261222-041352.jpg                7.964312     7.999798     250.814782     0.562292     PASS
+20261222-041429.jpg                7.965403     7.999770     276.936875     0.164987     PASS
+20261222-041821.jpg                7.965824     7.999827     242.903915     0.696615     PASS
+20261222-041857.jpg                7.964560     7.999810     236.568021      0.79017     PASS
+20261222-041933.jpg                7.963456     7.999791     255.210609     0.484506     PASS
+20261222-042351.jpg                7.964875     7.999795     266.959429     0.290842     PASS
+20261222-042421.jpg                7.964497     7.999804     244.585914     0.669288     PASS
+20261222-042455.jpg                7.964971     7.999825     228.020479     0.886826     PASS
+20261222-042753.jpg                7.965449     7.999824     239.606320     0.747354     PASS
+20261222-042827.jpg                7.963116     7.999790     255.938734     0.471685     PASS
+20261222-042855.jpg                7.965097     7.999800     246.132706     0.643446     PASS
+20261222-043448.jpg                7.965965     7.999830     233.312891     0.831281     PASS
+20261222-043520.jpg                7.964575     7.999791     259.455633     0.410739     PASS
+20261222-043548.jpg                7.965125     7.999844     204.263997     0.991477     PASS
+20261222-043906.jpg                7.964696     7.999800     244.557558     0.669756     PASS
+20261222-043941.jpg                7.965145     7.999806     270.496093     0.241299     PASS
+20261222-044012.jpg                7.964026     7.999771     275.812417     0.176969     PASS
+PS C:\Users\x\Desktop\test\server\evaluate>                        
+
+
+PS C:\Users\x\Desktop\test\server\evaluate> .\correlation-data.py --directory C:\Users\x\Desktop\test\server\output\sub\          
+=================================================================
+20261222-041315.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.007688    -0.005479     0.003893     0.005686
+Ciphertext            -0.000168    -0.001715     0.000859     0.000914
+
+Saved: C:\Users\x\Desktop\test\server\output\sub\20261222-041315-correlation.png
+
+=================================================================
+20261222-041352.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.008764    -0.004315     0.002171     0.005084
+Ciphertext             0.000686     0.001533    -0.002052     0.001423
+
+Saved: C:\Users\x\Desktop\test\server\output\sub\20261222-041352-correlation.png
+
+=================================================================
+20261222-041429.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.010340    -0.005806     0.002969     0.006372
+Ciphertext             0.000241    -0.000168     0.000401     0.000270
+
+Saved: C:\Users\x\Desktop\test\server\output\sub\20261222-041429-correlation.png
+
+=================================================================
+20261222-041821.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.007952    -0.005908     0.002293     0.005384
+Ciphertext             0.000900     0.000616    -0.000027     0.000514
+
+Saved: C:\Users\x\Desktop\test\server\output\sub\20261222-041821-correlation.png
+
+=================================================================
+20261222-041857.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.009217    -0.007857     0.002483     0.006519
+Ciphertext            -0.000707    -0.001088     0.000432     0.000742
+
+Saved: C:\Users\x\Desktop\test\server\output\sub\20261222-041857-correlation.png
+
+=================================================================
+20261222-041933.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.009557    -0.005425     0.003808     0.006264
+Ciphertext            -0.000921     0.000734     0.001651     0.001102
+
+Saved: C:\Users\x\Desktop\test\server\output\sub\20261222-041933-correlation.png
+
+=================================================================
+20261222-042351.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.007575    -0.006348     0.003732     0.005885
+Ciphertext            -0.001013    -0.000015    -0.002232     0.001087
+
+Saved: C:\Users\x\Desktop\test\server\output\sub\20261222-042351-correlation.png
+
+=================================================================
+20261222-042421.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.011237    -0.007289     0.003481     0.007336
+Ciphertext            -0.001788    -0.001062     0.000047     0.000966
+
+Saved: C:\Users\x\Desktop\test\server\output\sub\20261222-042421-correlation.png
+
+=================================================================
+20261222-042455.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.008008    -0.007680     0.004905     0.006864
+Ciphertext             0.000329    -0.000362    -0.001410     0.000700
+
+Saved: C:\Users\x\Desktop\test\server\output\sub\20261222-042455-correlation.png
+
+=================================================================
+20261222-042753.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.006063    -0.004571     0.002417     0.004350
+Ciphertext             0.002639     0.002622     0.000276     0.001846
+
+Saved: C:\Users\x\Desktop\test\server\output\sub\20261222-042753-correlation.png
+
+=================================================================
+20261222-042827.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.006905    -0.008356     0.004095     0.006452
+Ciphertext             0.001186    -0.000152    -0.000682     0.000673
+
+Saved: C:\Users\x\Desktop\test\server\output\sub\20261222-042827-correlation.png
+
+=================================================================
+20261222-042855.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.010079    -0.007197     0.004373     0.007217
+Ciphertext             0.001153    -0.000709     0.000200     0.000687
+
+Saved: C:\Users\x\Desktop\test\server\output\sub\20261222-042855-correlation.png
+
+=================================================================
+20261222-043448.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.008359    -0.005504     0.001144     0.005002
+Ciphertext             0.000517     0.000984     0.000794     0.000765
+
+Saved: C:\Users\x\Desktop\test\server\output\sub\20261222-043448-correlation.png
+
+=================================================================
+20261222-043520.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.010329    -0.005892     0.003207     0.006476
+Ciphertext            -0.001733     0.000534    -0.001338     0.001201
+
+Saved: C:\Users\x\Desktop\test\server\output\sub\20261222-043520-correlation.png
+
+=================================================================
+20261222-043548.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.006659    -0.006515     0.002279     0.005151
+Ciphertext             0.000456    -0.001150    -0.000925     0.000844
+
+Saved: C:\Users\x\Desktop\test\server\output\sub\20261222-043548-correlation.png
+
+=================================================================
+20261222-043906.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.008936    -0.006281     0.003153     0.006123
+Ciphertext            -0.001536    -0.001169    -0.001417     0.001374
+
+Saved: C:\Users\x\Desktop\test\server\output\sub\20261222-043906-correlation.png
+
+=================================================================
+20261222-043941.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.007453    -0.004961     0.002777     0.005064
+Ciphertext            -0.000796     0.000364     0.000195     0.000451
+
+Saved: C:\Users\x\Desktop\test\server\output\sub\20261222-043941-correlation.png
+
+=================================================================
+20261222-044012.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.010178    -0.008336     0.004032     0.007515
+Ciphertext            -0.001956     0.002051     0.002870     0.002292
+
+Saved: C:\Users\x\Desktop\test\server\output\sub\20261222-044012-correlation.png
+PS C:\Users\x\Desktop\test\server\evaluate> .\correlation-data.py --directory C:\Users\x\Desktop\test\server\output\per\          
+=================================================================
+20261222-033459.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.008170    -0.005284     0.003030     0.005495
+Ciphertext            -0.000451    -0.000390    -0.001987     0.000943
+
+Saved: C:\Users\x\Desktop\test\server\output\per\20261222-033459-correlation.png
+
+=================================================================
+20261222-033531.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.007579    -0.005802     0.002640     0.005340
+Ciphertext            -0.000465     0.001055     0.000649     0.000723
+
+Saved: C:\Users\x\Desktop\test\server\output\per\20261222-033531-correlation.png
+
+=================================================================
+20261222-033608.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.007947    -0.006511     0.003296     0.005918
+Ciphertext             0.000205    -0.002161     0.000585     0.000984
+
+Saved: C:\Users\x\Desktop\test\server\output\per\20261222-033608-correlation.png
+
+=================================================================
+20261222-034045.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.007599    -0.005242     0.000834     0.004558
+Ciphertext            -0.001734     0.000694     0.000432     0.000953
+
+Saved: C:\Users\x\Desktop\test\server\output\per\20261222-034045-correlation.png
+
+=================================================================
+20261222-034117.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.008696    -0.008590     0.004069     0.007118
+Ciphertext             0.000086    -0.001053    -0.001335     0.000825
+
+Saved: C:\Users\x\Desktop\test\server\output\per\20261222-034117-correlation.png
+
+=================================================================
+20261222-034151.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.008582    -0.007657     0.002715     0.006318
+Ciphertext             0.000142     0.001152    -0.000219     0.000504
+
+Saved: C:\Users\x\Desktop\test\server\output\per\20261222-034151-correlation.png
+
+=================================================================
+20261222-034605.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.008524    -0.005251     0.002538     0.005438
+Ciphertext            -0.000068     0.000799    -0.000683     0.000517
+
+Saved: C:\Users\x\Desktop\test\server\output\per\20261222-034605-correlation.png
+
+=================================================================
+20261222-034656.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.008358    -0.004663     0.003613     0.005544
+Ciphertext             0.002471    -0.000033     0.000098     0.000868
+
+Saved: C:\Users\x\Desktop\test\server\output\per\20261222-034656-correlation.png
+
+=================================================================
+20261222-034735.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.008243    -0.006491     0.003082     0.005939
+Ciphertext            -0.001025    -0.000964    -0.001107     0.001032
+
+Saved: C:\Users\x\Desktop\test\server\output\per\20261222-034735-correlation.png
+
+=================================================================
+20261222-035027.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.007646    -0.004688     0.002620     0.004985
+Ciphertext            -0.000075    -0.000119    -0.001088     0.000427
+
+Saved: C:\Users\x\Desktop\test\server\output\per\20261222-035027-correlation.png
+
+=================================================================
+20261222-035105.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.008756    -0.006994     0.002510     0.006087
+Ciphertext            -0.000200    -0.000876     0.000327     0.000468
+
+Saved: C:\Users\x\Desktop\test\server\output\per\20261222-035105-correlation.png
+
+=================================================================
+20261222-035150.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.007720    -0.005923     0.002407     0.005350
+Ciphertext            -0.001376    -0.000588     0.000056     0.000674
+
+Saved: C:\Users\x\Desktop\test\server\output\per\20261222-035150-correlation.png
+
+=================================================================
+20261222-035854.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.008522    -0.007508     0.004432     0.006821
+Ciphertext            -0.001496     0.000458     0.000060     0.000672
+
+Saved: C:\Users\x\Desktop\test\server\output\per\20261222-035854-correlation.png
+
+=================================================================
+20261222-035935.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.007565    -0.005010     0.003549     0.005375
+Ciphertext             0.001322    -0.000028     0.000835     0.000728
+
+Saved: C:\Users\x\Desktop\test\server\output\per\20261222-035935-correlation.png
+
+=================================================================
+20261222-040034.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.006896    -0.005580     0.002820     0.005099
+Ciphertext            -0.000189     0.000378     0.000491     0.000353
+
+Saved: C:\Users\x\Desktop\test\server\output\per\20261222-040034-correlation.png
+
+=================================================================
+20261222-040809.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.008574    -0.006320     0.001499     0.005464
+Ciphertext            -0.000505     0.000347     0.001465     0.000772
+
+Saved: C:\Users\x\Desktop\test\server\output\per\20261222-040809-correlation.png
+
+=================================================================
+20261222-040844.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.006112    -0.006951     0.005418     0.006160
+Ciphertext            -0.002025     0.000687    -0.000254     0.000988
+
+Saved: C:\Users\x\Desktop\test\server\output\per\20261222-040844-correlation.png
+
+=================================================================
+20261222-040921.jpg
+=================================================================
+
+Byte Pearson Correlation
+Data                         L1           L2           L3     Mean Abs
+----------------------------------------------------------------------
+Recovered JPEG        -0.008601    -0.007887     0.003941     0.006810
+Ciphertext             0.001117    -0.000386     0.000223     0.000575
+
+Saved: C:\Users\x\Desktop\test\server\output\per\20261222-040921-correlation.png
+PS C:\Users\x\Desktop\test\server\evaluate>    
+
+
+
+-------------------------------------------------------------
+Server:
+C:\Users\x\Desktop\test\server>server_tls.py --keys ../vfs
+2026-12-23 13:23:05,857 INFO Server identity C809A89B576C (192.168.0.21)
+2026-12-23 13:23:05,858 INFO Storage server listening on port 9000
+2026-12-23 13:24:48,275 INFO SHA-256 matched: 395aa05102cbb0f8827a2071d679726c8aef363c3e2871e2a8ff2ff0bf15a3c8
+2026-12-23 13:24:48,277 INFO Verified and stored output\20261223-132445.jpg.enc (608895 bytes)
+
+Master:
++-------+------------+-----------------+-----------------+
+| RSSI  | Interface  | IP Address      | Broadcast       |
++-------+------------+-----------------+-----------------+
+| -40   | STA        | 192.168.0.169   | 192.168.0.255   |
+| 0     | AP         | 1.48.0.1        | 1.48.255.255    |
++-------+------------+-----------------+-----------------+
+I (9236) [DEBUG]: mesh_task: crypto keys loaded (mac=B81F3FD0CC30)
+I (13026) wifi:<ba-add>idx:0 (ifx:0, 6c:26:36:af:73:0c), tid:6, ssn:6, winSize:64
+W (13236) [DEBUG]: mesh_task: Time synchronized
+I (13546) [DEBUG]: camera_power_init: Camera power initialized
+I (13546) s3 ll_cam: DMA Channel=0
+I (13556) ov3640: Mismatch PID=0x5640
+I (13556) ov3660: Mismatch PID=0x5640
+I (13556) camera: Camera PID=0x5640 VER=0x00 MIDL=0x00 MIDH=0x00
+I (13556) camera: Detected OV5640 camera
+I (13556) camera: Detected camera at address=0x3c
+I (14246) s3 ll_cam: node_size: 3840, nodes_per_line: 1, lines_per_node: 24
+I (14246) s3 ll_cam: dma_half_buffer_min:  3840, dma_half_buffer:  3840, lines_per_half_buffer: 24, dma_buffer_size: 30720
+I (14266) ov5640: Set PLL: bypass: 0, multiplier: 20, sys_div: 1, pre_div: 1, root_2x: 0, pclk_root_div: 1, pclk_manual: 1, pclk_div: 8
+I (14266) ov5640: Calculated XVCLK: 16000000 Hz, REFIN: 16000000 Hz, VCO: 320000000 Hz, PLL_CLK: 128000000 Hz, SYSCLK: 32000000 Hz, PCLK: 8000000 Hz
+I (14296) [DEBUG]: camera_init: Camera initialized successfully
+I (14496) [DEBUG]: camera_set_mode: Camera mode changed: ESP_OK
+I (16496) [DEBUG]: camera_wait_for_change: Waiting for scene change
+I (23496) [DEBUG]: camera_wait_for_change: Changed pixels=0.01%
+I (23996) [DEBUG]: camera_wait_for_change: Changed pixels=0.01%
+I (38996) [DEBUG]: camera_wait_for_change: Changed pixels=0.01%
+I (39496) [DEBUG]: camera_wait_for_change: Changed pixels=0.01%
+I (39996) [DEBUG]: camera_wait_for_change: Changed pixels=0.01%
+I (67316) wifi:new:<1,0>, old:<1,0>, ap:<1,0>, sta:<1,0>, prof:1, snd_ch_cfg:0x0
+I (67316) wifi:station: 90:e5:b1:cc:22:c8 join, AID=1, bgn, 20
+I (67326) [DEBUG]: AP client accepted - STA is ready
+I (67356) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 1.48.0.2
+I (93996) [DEBUG]: camera_wait_for_change: Changed pixels=1.27%
+I (94496) [DEBUG]: camera_wait_for_change: Changed pixels=5.83%
+I (94496) [DEBUG]: camera_wait_for_change: Scene change detected (5.83%)
+I (94496) [DEBUG]: camera_deinit: Camera deinitialized
+I (94896) [DEBUG]: camera_power_init: Camera power initialized
+I (94896) s3 ll_cam: DMA Channel=0
+I (94906) ov3640: Mismatch PID=0x5640
+I (94906) ov3660: Mismatch PID=0x5640
+I (94906) camera: Camera PID=0x5640 VER=0x00 MIDL=0x00 MIDH=0x00
+I (94906) camera: Detected OV5640 camera
+I (94906) camera: Detected camera at address=0x3c
+I (95606) ov5640: Set PLL: bypass: 0, multiplier: 160, sys_div: 4, pre_div: 2, root_2x: 0, pclk_root_div: 2, pclk_manual: 1, pclk_div: 4
+I (95606) ov5640: Calculated XVCLK: 16000000 Hz, REFIN: 8000000 Hz, VCO: 1280000000 Hz, PLL_CLK: 128000000 Hz, SYSCLK: 32000000 Hz, PCLK: 8000000 Hz
+I (95646) [DEBUG]: camera_init: Camera initialized successfully
+I (95846) [DEBUG]: camera_set_mode: Camera mode changed: ESP_OK
+I (96456) [DEBUG]: camera_capture: JPEG captured (2560x1920, 608702 bytes)
+I (96486) [DEBUG]: camera_deinit: Camera deinitialized
+I (96486) [DEBUG]: image_prepare: Image prepared (608702 bytes)
+W (96506) [DEBUG]: Original JPEG SHA-256: 395aa05102cbb0f8827a2071d679726c8aef363c3e2871e2a8ff2ff0bf15a3c8
+I (96516) [DEBUG]: image_calculate_sha256: SHA-256 calculated
+I (96526) [DEBUG]: chaotic_generate_parameters: Chaotic parameters derived
+I (96756) [DEBUG]: send_discover: DISCOVER sent to 1.48.255.255 (master=B81F3FD0CC30, session=5858970AF0F98B395E303001F64F8A64)
+W (96756) [DEBUG]: discover_workers: Discovery timeout=30000 ms
+I (97406) wifi:<ba-add>idx:2 (ifx:1, 90:e5:b1:cc:22:c8), tid:0, ssn:0, winSize:64
+I (100916) [DEBUG]: tls_server_task: TLS client from 1.48.0.2
+I (100926) [DEBUG]: handle_packet: Received TCP packet, 192 bytes from 1.48.0.2
+I (101416) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (101416) [DEBUG]: worker_register: Worker 90E5B1CC22C8 registered, IP=1.48.0.2, fd=56
+I (101416) [DEBUG]: handle_alive: Authenticated ALIVE from 90E5B1CC22C8 (IP=1.48.0.2, fd=56, session=5858970AF0F98B395E303001F64F8A64, task=-, seq=1, index=0)
+I (126826) [DEBUG]: discover_workers: Discovered 1 workers
+I (126826) [DEBUG]: scheduler_run: Workers=1, block size=608702 bytes
+I (126826) [DEBUG]: image_split: Image split into 1 blocks, block size=608702
+I (126846) [DEBUG]: image_allocate_encrypted: Encrypted image allocated (608895 bytes)
+I (127946) [DEBUG]: blocks_init: Initialized 1 blocks
+W (127946) [DEBUG]: assign_block: Block=1 IV=0.501461111310436 Mask=D2CA5491D569775F4639F034D599128B79D0F4289F8E40D2A3D2C25C90FF35CC
+I (127956) [DEBUG]: block_assign: Block=1 assigned to worker=0, attempt=1
+I (128196) [DEBUG]: sign_and_send: Signed packet sent (349 bytes)
+I (128196) [DEBUG]: send_task: TASK 1 sent to 90E5B1CC22C8
+I (129716) [DEBUG]: handle_packet: Received TCP packet, 338 bytes from 1.48.0.2
+I (130166) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (130166) [DEBUG]: block_accept: Block=1 accepted
+I (130166) [DEBUG]: handle_accept: Block 1 accepted by 90E5B1CC22C8
+I (130226) [DEBUG]: handle_packet: Received TCP packet, 190 bytes from 1.48.0.2
+I (130686) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (132456) [DEBUG]: sign_and_send: Signed packet sent (608893 bytes)
+I (132456) [DEBUG]: send_data: DATA sent successfully (session=5858970AF0F98B395E303001F64F8A64, rows=0-608701, data=608702 bytes)
+I (132466) [DEBUG]: handle_read: Block 1 sent to 90E5B1CC22C8 (608702 bytes)
+I (136186) [DEBUG]: handle_packet: Received TCP packet, 608894 bytes from 1.48.0.2
+I (136656) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (136686) [DEBUG]: block_written: Block=1 written
+I (136916) [DEBUG]: sign_and_send: Signed packet sent (188 bytes)
+I (136916) [DEBUG]: send_ok: OK sent successfully (session=5858970AF0F98B395E303001F64F8A64, rows=0-608701)
+I (136926) [DEBUG]: handle_write: Block 1 written (608702 bytes), OK sent
+I (137906) [DEBUG]: handle_packet: Received TCP packet, 181 bytes from 1.48.0.2
+I (138366) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (138366) [DEBUG]: block_complete: Block=1 completed
+I (138366) [DEBUG]: handle_done: Block 1 completed by 90E5B1CC22C8
+I (138376) [DEBUG]: blocks_all_completed: All 1 blocks completed
+I (138376) [DEBUG]: execute_blocks: All blocks completed
+I (138386) [DEBUG]: metadata_serialize: Metadata serialized (100 bytes)
+I (138826) [DEBUG]: metadata_encrypt: Encrypted metadata generated (193 bytes)
+I (138826) [DEBUG]: image_write_metadata: Metadata written (193 bytes)
+W (138826) [DEBUG]: itcp_connect: Free internal heap=206959, largest block=110580
+I (138886) wifi:<ba-add>idx:1 (ifx:0, 6c:26:36:af:73:0c), tid:0, ssn:5, winSize:64
+I (140496) [DEBUG]: itcp_connect: TLS connected 192.168.0.21:9000 (peer=C809A89B576C)
+I (141976) [DEBUG]: sign_and_send: Signed packet sent (609102 bytes)
+I (141976) [DEBUG]: send_store: STORE sent successfully (session=5858970AF0F98B395E303001F64F8A64, file=20261223-132445.jpg.enc, data=608895 bytes)
+W (142546) [DEBUG]: tls_recv_exact: esp_tls_conn_read=0
+W (142546) [DEBUG]: tls_rx_task: fd=57 tls_rx_task exiting
+I (142546) [DEBUG]: handle_packet: Received TCP packet, 179 bytes from 192.168.0.21
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS Server HS       3507.27     561.16    46.30     0.67     157.94     639.36        161.44        643.52       3.66    2777.75  
+TLS RX                 1.28       0.20      N/A      N/A     165.01     639.36        166.74        639.36       2.14       1.01  
+TLS TX                 3.56       0.57      N/A      N/A     168.29    1247.46        168.29       1247.46       3.97       2.82  
+TLS RX               137.04      21.93     4.88     0.89     164.91    1247.46        166.68       1247.46       2.14     108.53  
+TLS RX               394.77      63.16    87.50     0.00     164.77    1247.46        167.11       1251.60       2.14     312.66  
+TLS TX              1466.73     234.68    76.72    23.97     171.25    2463.47        181.09       2463.47       3.97    1161.65  
+TLS RX              1129.26     180.68    97.61    24.94     164.54    1855.46        175.26       1855.46       2.30     894.37  
+TLS TX                 4.06       0.65      N/A      N/A     167.89    1855.46        167.89       1855.46       3.97       3.22  
+TLS RX                91.25      14.60      N/A      N/A     164.76    1247.46        166.53       1247.46       2.30      72.27  
+TLS Connect         1658.12     265.30    97.13     0.50     171.57    1275.62        173.74       1279.59       4.30    1313.23  
+TLS TX              1164.12     186.26    85.19    21.67     183.27    2492.26        192.23       2492.26       4.30     921.98  
+TLS RX                 0.02       0.00      N/A      N/A     177.21    1276.25        177.21       1276.25       2.28       0.02  
+I (143096) [DEBUG]: verify_signed: Signature verified for C809A89B576C
+I (143096) [DEBUG]: store_reply: Server result ESP_OK
+I (143096) [DEBUG]: handle_ok: Image storage confirmed by C809A89B576C
+I (143096) [DEBUG]: upload_image: STORE result ESP_OK
+I (143106) [DEBUG]: blocks_reset: Block table released
+I (143126) [DEBUG]: image_reset: Image resources released
+I (143126) [DEBUG]: scheduler_run: Operation finished: ESP_OK
+I (143126) [DEBUG]: mesh_task: Scheduler finished: ESP_OK
+I (144426) [DEBUG]: camera_power_init: Camera power initialized
+I (144426) s3 ll_cam: DMA Channel=1
+I (144436) ov3640: Mismatch PID=0x5640
+I (144436) ov3660: Mismatch PID=0x5640
+I (144436) camera: Camera PID=0x5640 VER=0x00 MIDL=0x00 MIDH=0x00
+I (144436) camera: Detected OV5640 camera
+I (144436) camera: Detected camera at address=0x3c
+I (145126) s3 ll_cam: node_size: 3840, nodes_per_line: 1, lines_per_node: 24
+I (145126) s3 ll_cam: dma_half_buffer_min:  3840, dma_half_buffer:  3840, lines_per_half_buffer: 24, dma_buffer_size: 30720
+I (145146) ov5640: Set PLL: bypass: 0, multiplier: 20, sys_div: 1, pre_div: 1, root_2x: 0, pclk_root_div: 1, pclk_manual: 1, pclk_div: 8
+I (145146) ov5640: Calculated XVCLK: 16000000 Hz, REFIN: 16000000 Hz, VCO: 320000000 Hz, PLL_CLK: 128000000 Hz, SYSCLK: 32000000 Hz, PCLK: 8000000 Hz
+I (145176) [DEBUG]: camera_init: Camera initialized successfully
+I (145376) [DEBUG]: camera_set_mode: Camera mode changed: ESP_OK
+
+
+
+worker:
++-----------------+-----------------+-----------------+-----------------+
+| MAC             | IP              | Subnet          | Broadcast       |
++-----------------+-----------------+-----------------+-----------------+
+| 90E5B1CC22C8    | 1.48.0.2        | 255.255.0.0     | 1.48.255.255    |
++-----------------+-----------------+-----------------+-----------------+
+I (6334) [DEBUG]: mesh_task: crypto keys loaded (mac=90E5B1CC22C8)
+I (33884) [DEBUG]: handle_packet: Received UDP packet, 195 bytes from 1.48.0.1
+I (34334) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (34334) [DEBUG]: handle_discover: Authenticated DISCOVER from B81F3FD0CC30
+I (34334) wifi:<ba-add>idx:0 (ifx:0, b8:1f:3f:d0:cc:31), tid:0, ssn:0, winSize:64
+I (36754) [DEBUG]: itcp_connect: TLS connected 1.48.0.1:8888 (peer=B81F3FD0CC30)
+I (36974) [DEBUG]: sign_and_send: Signed packet sent (192 bytes)
+I (36974) [DEBUG]: send_alive: ALIVE sent successfully (session=5858970AF0F98B395E303001F64F8A64, task=-)
+I (36984) [DEBUG]: handle_discover: ALIVE sent to 1.48.0.1 (worker=90E5B1CC22C8)
+I (65834) [DEBUG]: handle_packet: Received TCP packet, 349 bytes from 1.48.0.1
+I (66284) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (66284) [DEBUG]: parse_task: PARAMS = [E,3FE00BF82C296995,3.990000009536743,608702,1,8,1.48.0.1,8888,B81F3FD0CC30,D2CA5491D569775F4639F034D599128B79D0F4289F8E40D2A3D2C25C90FF35CC]
+I (66514) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (66744) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (66744) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-608701
+I (69404) [DEBUG]: handle_packet: Received TCP packet, 608893 bytes from 1.48.0.1
+I (69874) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (73104) [DEBUG]: sign_and_send: Signed packet sent (608894 bytes)
+I (73104) [DEBUG]: handle_data: Block rows 0-608701 processed and WRITE sent
+I (74084) [DEBUG]: handle_packet: Received TCP packet, 188 bytes from 1.48.0.1
+I (74534) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (74754) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (74754) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+DISCOVER Verify      439.94      70.39   100.00     0.21     148.84       2.70        153.01          2.70       2.63     348.43
+TLS Connect         2419.84     387.17    64.15     0.06     184.04       2.70        187.95          2.92       3.88    1916.51
+TLS TX                 1.40       0.22      N/A      N/A     192.94       2.70        193.39          2.70       3.88       1.11
+TLS RX               206.44      33.03     1.85     0.21     189.87       2.70        191.64          2.70       2.01     163.50
+TASK Auth            441.96      70.71   100.00     0.46     189.82       2.70        193.98          2.70       3.88     350.03
+Allocation             0.02       0.00      N/A      N/A     189.82     610.71        189.82        610.71       3.88       0.01
+TLS TX                 2.65       0.42      N/A      N/A     193.43     610.71        193.43        610.71       3.88       2.10
+TLS TX                 2.58       0.41      N/A      N/A     193.29     610.71        193.29        610.71       3.88       2.04
+TLS RX              1195.80     191.33    63.73    13.00     189.48    1218.71        197.18       1218.71       2.23     947.08
+Data Verify          467.09      74.74   100.00     0.00     189.43    1218.71        193.61       1218.71       3.88     369.94
+Data Copy             27.49       4.40      N/A      N/A     189.43    1218.71        189.43       1218.71       3.88      21.77
+Diffusion            138.61      22.18   100.00     0.00     189.43    1218.71        189.43       1218.71       3.88     109.78  Encrypt
+Chaotic             1619.67     259.15   100.00     0.00     189.43    1218.71        189.48       1218.71       3.88    1282.78  sub
+TLS TX              1141.72     182.67    51.69    16.34     194.29    2434.72        204.17       2434.72       3.88     904.24
+TLS RX               231.09      36.97     1.95     0.43     189.71     610.71        191.47        610.71       2.23     183.02
+TLS TX                 2.57       0.41      N/A      N/A     193.11     610.71        193.11        610.71       3.88       2.04
