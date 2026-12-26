@@ -1,0 +1,61 @@
+PS C:\Users\x\Desktop\test\server\evaluate> .\prepare-nist.ps1 -Directory C:\Users\x\Desktop\test\server\output\nist\sub          20261222-041315.jpg.enc : 986799 bytes
+20261222-041352.jpg.enc : 897722 bytes
+20261222-041429.jpg.enc : 869413 bytes
+20261222-041821.jpg.enc : 1012641 bytes
+20261222-041857.jpg.enc : 896136 bytes
+20261222-041933.jpg.enc : 878947 bytes
+20261222-042351.jpg.enc : 938213 bytes
+20261222-042421.jpg.enc : 900861 bytes
+20261222-042455.jpg.enc : 938881 bytes
+20261222-042753.jpg.enc : 983216 bytes
+20261222-042827.jpg.enc : 878421 bytes
+20261222-042855.jpg.enc : 886481 bytes
+20261222-043448.jpg.enc : 993209 bytes
+20261222-043520.jpg.enc : 894465 bytes
+20261222-043548.jpg.enc : 946510 bytes
+20261222-043906.jpg.enc : 883285 bytes
+20261222-043941.jpg.enc : 1004935 bytes
+20261222-044012.jpg.enc : 867357 bytes
+
+--------------------------------------------
+Security test   : False
+Files found     : 18
+Binary file     : C:\Users\x\Desktop\test\server\output\nist\sub\nist.bin
+Payload size    : 16657492 bytes
+Sequence length : 1,000,000 bits
+Sequences       : 133
+Unused bytes    : 32492
+Required        : 100 sequences
+--------------------------------------------
+READY FOR NIST TESTING
+PS C:\Users\x\Desktop\test\server\evaluate> .\prepare-nist.ps1 -Directory C:\Users\x\Desktop\test\server\output\nist\per          20261222-033459.jpg.enc : 953153 bytes
+20261222-033531.jpg.enc : 938631 bytes
+20261222-033608.jpg.enc : 958869 bytes
+20261222-034045.jpg.enc : 1014898 bytes
+20261222-034117.jpg.enc : 885613 bytes
+20261222-034151.jpg.enc : 930163 bytes
+20261222-034605.jpg.enc : 1033162 bytes
+20261222-034656.jpg.enc : 1027074 bytes
+20261222-034735.jpg.enc : 944945 bytes
+20261222-035027.jpg.enc : 1027600 bytes
+20261222-035105.jpg.enc : 937635 bytes
+20261222-035150.jpg.enc : 997257 bytes
+20261222-035854.jpg.enc : 826529 bytes
+20261222-035935.jpg.enc : 905410 bytes
+20261222-040034.jpg.enc : 967444 bytes
+20261222-040809.jpg.enc : 958400 bytes
+20261222-040844.jpg.enc : 928246 bytes
+20261222-040921.jpg.enc : 859560 bytes
+
+--------------------------------------------
+Security test   : False
+Files found     : 18
+Binary file     : C:\Users\x\Desktop\test\server\output\nist\per\nist.bin
+Payload size    : 17094589 bytes
+Sequence length : 1,000,000 bits
+Sequences       : 136
+Unused bytes    : 94589
+Required        : 100 sequences
+--------------------------------------------
+READY FOR NIST TESTING
+PS C:\Users\x\Desktop\test\server\evaluate> 
