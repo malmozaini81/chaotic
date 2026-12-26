@@ -1,0 +1,192 @@
+Server log:
+C:\Users\x\Desktop\test\server>server_tls.py --keys ../vfs
+2026-12-23 12:07:02,834 INFO Server identity C809A89B576C (192.168.0.21)
+2026-12-23 12:07:02,834 INFO Storage server listening on port 9000
+2026-12-23 12:07:57,948 INFO SHA-256 matched: 3ebb9f9ac1737613dc074c5baceaaab52eff005db55ff89ebb90c3ae5f422979
+2026-12-23 12:07:57,950 INFO Verified and stored output\20261223-120754.jpg.enc (934374 bytes)
+
+Master log:
++-------+------------+-----------------+-----------------+
+| RSSI  | Interface  | IP Address      | Broadcast       |
++-------+------------+-----------------+-----------------+
+| -59   | STA        | 192.168.0.169   | 192.168.0.255   |
+| 0     | AP         | 1.48.0.1        | 1.48.255.255    |
++-------+------------+-----------------+-----------------+
+I (9236) [DEBUG]: mesh_task: crypto keys loaded (mac=B81F3FD0CC30)
+I (10576) wifi:<ba-add>idx:0 (ifx:0, 6c:26:36:af:73:0c), tid:6, ssn:6, winSize:64
+W (11236) [DEBUG]: mesh_task: Time synchronized
+I (11546) [DEBUG]: camera_power_init: Camera power initialized
+I (11546) s3 ll_cam: DMA Channel=0
+I (11556) ov3640: Mismatch PID=0x5640
+I (11556) ov3660: Mismatch PID=0x5640
+I (11556) camera: Camera PID=0x5640 VER=0x00 MIDL=0x00 MIDH=0x00
+I (11556) camera: Detected OV5640 camera
+I (11556) camera: Detected camera at address=0x3c
+I (12246) s3 ll_cam: node_size: 3840, nodes_per_line: 1, lines_per_node: 24
+I (12246) s3 ll_cam: dma_half_buffer_min:  3840, dma_half_buffer:  3840, lines_per_half_buffer: 24, dma_buffer_size: 30720
+I (12266) ov5640: Set PLL: bypass: 0, multiplier: 20, sys_div: 1, pre_div: 1, root_2x: 0, pclk_root_div: 1, pclk_manual: 1, pclk_div: 8
+I (12266) ov5640: Calculated XVCLK: 16000000 Hz, REFIN: 16000000 Hz, VCO: 320000000 Hz, PLL_CLK: 128000000 Hz, SYSCLK: 32000000 Hz, PCLK: 8000000 Hz
+I (12296) [DEBUG]: camera_init: Camera initialized successfully
+I (12496) [DEBUG]: camera_set_mode: Camera mode changed: ESP_OK
+I (13626) wifi:new:<1,0>, old:<1,0>, ap:<1,0>, sta:<1,0>, prof:1, snd_ch_cfg:0x0
+I (13626) wifi:station: 90:e5:b1:cc:22:c8 join, AID=1, bgn, 20
+I (13626) [DEBUG]: AP client accepted - STA is ready
+I (13666) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 1.48.0.2
+I (14496) [DEBUG]: camera_wait_for_change: Waiting for scene change
+I (24996) [DEBUG]: camera_wait_for_change: Changed pixels=6.98%
+I (24996) [DEBUG]: camera_wait_for_change: Scene change detected (6.98%)
+I (24996) [DEBUG]: camera_deinit: Camera deinitialized
+I (25396) [DEBUG]: camera_power_init: Camera power initialized
+I (25396) s3 ll_cam: DMA Channel=0
+I (25406) ov3640: Mismatch PID=0x5640
+I (25406) ov3660: Mismatch PID=0x5640
+I (25406) camera: Camera PID=0x5640 VER=0x00 MIDL=0x00 MIDH=0x00
+I (25406) camera: Detected OV5640 camera
+I (25406) camera: Detected camera at address=0x3c
+I (26106) ov5640: Set PLL: bypass: 0, multiplier: 160, sys_div: 4, pre_div: 2, root_2x: 0, pclk_root_div: 2, pclk_manual: 1, pclk_div: 4
+I (26106) ov5640: Calculated XVCLK: 16000000 Hz, REFIN: 8000000 Hz, VCO: 1280000000 Hz, PLL_CLK: 128000000 Hz, SYSCLK: 32000000 Hz, PCLK: 8000000 Hz
+I (26136) [DEBUG]: camera_init: Camera initialized successfully
+I (26336) [DEBUG]: camera_set_mode: Camera mode changed: ESP_OK
+I (26956) [DEBUG]: camera_capture: JPEG captured (2560x1920, 934181 bytes)
+I (27006) [DEBUG]: camera_deinit: Camera deinitialized
+I (27006) [DEBUG]: image_prepare: Image prepared (934181 bytes)
+W (27036) [DEBUG]: Original JPEG SHA-256: 3ebb9f9ac1737613dc074c5baceaaab52eff005db55ff89ebb90c3ae5f422979
+I (27036) [DEBUG]: image_calculate_sha256: SHA-256 calculated
+I (27056) [DEBUG]: chaotic_generate_parameters: Chaotic parameters derived
+I (27276) [DEBUG]: send_discover: DISCOVER sent to 1.48.255.255 (master=B81F3FD0CC30, session=EAE3A818033CFE7CBDEF7145678F0476)
+W (27276) [DEBUG]: discover_workers: Discovery timeout=30000 ms
+I (27766) wifi:<ba-add>idx:2 (ifx:1, 90:e5:b1:cc:22:c8), tid:0, ssn:0, winSize:64
+I (31276) [DEBUG]: tls_server_task: TLS client from 1.48.0.2
+I (31276) [DEBUG]: handle_packet: Received TCP packet, 192 bytes from 1.48.0.2
+I (31766) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (31766) [DEBUG]: worker_register: Worker 90E5B1CC22C8 registered, IP=1.48.0.2, fd=56
+I (31776) [DEBUG]: handle_alive: Authenticated ALIVE from 90E5B1CC22C8 (IP=1.48.0.2, fd=56, session=EAE3A818033CFE7CBDEF7145678F0476, task=-, seq=1, index=0)
+I (57386) [DEBUG]: discover_workers: Discovered 1 workers
+I (57386) [DEBUG]: scheduler_run: Workers=1, block size=934181 bytes
+I (57386) [DEBUG]: image_split: Image split into 1 blocks, block size=934181
+I (57416) [DEBUG]: image_allocate_encrypted: Encrypted image allocated (934374 bytes)
+I (59106) [DEBUG]: blocks_init: Initialized 1 blocks
+W (59106) [DEBUG]: assign_block: Block=1 IV=0.3430002394061463 Mask=CEA099A8BC6C4AFF9A1DE9ED02F2E4CCF6CC7F84517AFF17EC68FD647051F0B2
+I (59116) [DEBUG]: block_assign: Block=1 assigned to worker=0, attempt=1
+I (59346) [DEBUG]: sign_and_send: Signed packet sent (349 bytes)
+I (59346) [DEBUG]: send_task: TASK 1 sent to 90E5B1CC22C8
+I (60596) [DEBUG]: handle_packet: Received TCP packet, 338 bytes from 1.48.0.2
+I (61046) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (61046) [DEBUG]: block_accept: Block=1 accepted
+I (61046) [DEBUG]: handle_accept: Block 1 accepted by 90E5B1CC22C8
+I (61106) [DEBUG]: handle_packet: Received TCP packet, 190 bytes from 1.48.0.2
+I (61556) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (63866) [DEBUG]: sign_and_send: Signed packet sent (934372 bytes)
+I (63866) [DEBUG]: send_data: DATA sent successfully (session=EAE3A818033CFE7CBDEF7145678F0476, rows=0-934180, data=934181 bytes)
+I (63876) [DEBUG]: handle_read: Block 1 sent to 90E5B1CC22C8 (934181 bytes)
+I (69226) [DEBUG]: handle_packet: Received TCP packet, 934373 bytes from 1.48.0.2
+I (69706) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (69756) [DEBUG]: block_written: Block=1 written
+I (69986) [DEBUG]: sign_and_send: Signed packet sent (188 bytes)
+I (69986) [DEBUG]: send_ok: OK sent successfully (session=EAE3A818033CFE7CBDEF7145678F0476, rows=0-934180)
+I (69986) [DEBUG]: handle_write: Block 1 written (934181 bytes), OK sent
+I (71346) [DEBUG]: handle_packet: Received TCP packet, 181 bytes from 1.48.0.2
+I (71796) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (71796) [DEBUG]: block_complete: Block=1 completed
+I (71796) [DEBUG]: handle_done: Block 1 completed by 90E5B1CC22C8
+I (71806) [DEBUG]: blocks_all_completed: All 1 blocks completed
+I (71806) [DEBUG]: execute_blocks: All blocks completed
+I (71816) [DEBUG]: metadata_serialize: Metadata serialized (100 bytes)
+I (72256) [DEBUG]: metadata_encrypt: Encrypted metadata generated (193 bytes)
+I (72256) [DEBUG]: image_write_metadata: Metadata written (193 bytes)
+W (72256) [DEBUG]: itcp_connect: Free internal heap=206799, largest block=110580
+I (72276) wifi:<ba-add>idx:1 (ifx:0, 6c:26:36:af:73:0c), tid:0, ssn:5, winSize:64
+I (73906) [DEBUG]: itcp_connect: TLS connected 192.168.0.21:9000 (peer=C809A89B576C)
+I (76216) [DEBUG]: sign_and_send: Signed packet sent (934581 bytes)
+I (76216) [DEBUG]: send_store: STORE sent successfully (session=EAE3A818033CFE7CBDEF7145678F0476, file=20261223-120754.jpg.enc, data=934374 bytes)
+I (76896) [DEBUG]: handle_packet: Received TCP packet, 179 bytes from 192.168.0.21
+W (76896) [DEBUG]: tls_recv_exact: esp_tls_conn_read=0
+W (76896) [DEBUG]: tls_rx_task: fd=57 tls_rx_task exiting
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS Server HS       3497.76        N/A    26.51    20.04     158.08     959.36        161.50        963.52       3.57    2770.22  
+TLS RX                 1.28       0.21      N/A      N/A     165.14     959.36        166.88        959.36       2.14       1.01  
+TLS TX                 3.55       0.57      N/A      N/A     168.46    1887.46        168.46       1887.46       3.97       2.81  
+TLS RX               146.21      23.39     2.80     2.33     165.08    1887.46        166.85       1887.46       2.14     115.79  
+TLS RX               428.16      68.51    88.77     0.70     164.94    1887.46        167.28       1891.62       2.14     339.10  
+TLS TX              1967.89     314.86    86.15    28.26     168.06    3743.47        181.34       3743.47       3.97    1558.57  
+TLS RX              1607.18     257.15    39.63    97.29     164.70    2815.46        175.76       2815.46       2.30    1272.89  
+TLS TX                 3.47       0.56      N/A      N/A     168.29    2815.46        168.29       2815.46       3.97       2.75  
+TLS RX               156.88      25.10     2.49     1.43     164.92    1887.46        166.70       1887.46       2.30     124.25  
+TLS Connect         1642.25     262.76    97.30     0.00     171.71    1915.62        173.61       1919.59       4.30    1300.66  
+TLS TX              1940.64     310.50    80.88    19.34     183.62    3772.26        191.98       3772.26       4.30    1536.99  
+TLS RX                 0.02       0.00      N/A      N/A     177.37    1916.25        177.37       1916.25       2.28       0.02  
+I (77446) [DEBUG]: verify_signed: Signature verified for C809A89B576C
+I (77446) [DEBUG]: store_reply: Server result ESP_OK
+I (77446) [DEBUG]: handle_ok: Image storage confirmed by C809A89B576C
+I (77456) [DEBUG]: upload_image: STORE result ESP_OK
+I (77456) [DEBUG]: blocks_reset: Block table released
+I (77496) [DEBUG]: image_reset: Image resources released
+I (77496) [DEBUG]: scheduler_run: Operation finished: ESP_OK
+I (77496) [DEBUG]: mesh_task: Scheduler finished: ESP_OK
+I (78796) [DEBUG]: camera_power_init: Camera power initialized
+I (78796) s3 ll_cam: DMA Channel=1
+I (78806) ov3640: Mismatch PID=0x5640
+I (78806) ov3660: Mismatch PID=0x5640
+I (78806) camera: Camera PID=0x5640 VER=0x00 MIDL=0x00 MIDH=0x00
+I (78806) camera: Detected OV5640 camera
+I (78806) camera: Detected camera at address=0x3c
+I (79496) s3 ll_cam: node_size: 3840, nodes_per_line: 1, lines_per_node: 24
+I (79496) s3 ll_cam: dma_half_buffer_min:  3840, dma_half_buffer:  3840, lines_per_half_buffer: 24, dma_buffer_size: 30720
+I (79516) ov5640: Set PLL: bypass: 0, multiplier: 20, sys_div: 1, pre_div: 1, root_2x: 0, pclk_root_div: 1, pclk_manual: 1, pclk_div: 8
+I (79516) ov5640: Calculated XVCLK: 16000000 Hz, REFIN: 16000000 Hz, VCO: 320000000 Hz, PLL_CLK: 128000000 Hz, SYSCLK: 32000000 Hz, PCLK: 8000000 Hz
+I (79546) [DEBUG]: camera_init: Camera initialized successfully
+I (79746) [DEBUG]: camera_set_mode: Camera mode changed: ESP_OK
+I (81746) [DEBUG]: camera_wait_for_change: Waiting for scene change
+
+
+
+worker log:
++-----------------+-----------------+-----------------+-----------------+
+| MAC             | IP              | Subnet          | Broadcast       |
++-----------------+-----------------+-----------------+-----------------+
+| 90E5B1CC22C8    | 1.48.0.2        | 255.255.0.0     | 1.48.255.255    |
++-----------------+-----------------+-----------------+-----------------+
+I (6277) [DEBUG]: mesh_task: crypto keys loaded (mac=90E5B1CC22C8)
+I (17887) [DEBUG]: handle_packet: Received UDP packet, 195 bytes from 1.48.0.1
+I (18327) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (18337) [DEBUG]: handle_discover: Authenticated DISCOVER from B81F3FD0CC30
+I (18337) wifi:<ba-add>idx:0 (ifx:0, b8:1f:3f:d0:cc:31), tid:0, ssn:0, winSize:64
+I (20747) [DEBUG]: itcp_connect: TLS connected 1.48.0.1:8888 (peer=B81F3FD0CC30)
+I (20967) [DEBUG]: sign_and_send: Signed packet sent (192 bytes)
+I (20967) [DEBUG]: send_alive: ALIVE sent successfully (session=EAE3A818033CFE7CBDEF7145678F0476, task=-)
+I (20967) [DEBUG]: handle_discover: ALIVE sent to 1.48.0.1 (worker=90E5B1CC22C8)
+I (50337) [DEBUG]: handle_packet: Received TCP packet, 349 bytes from 1.48.0.1
+I (50787) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (50787) [DEBUG]: parse_task: PARAMS = [E,3FD5F3B746B1409E,3.990000009536743,934181,1,8,1.48.0.1,8888,B81F3FD0CC30,CEA099A8BC6C4AFF9A1DE9ED02F2E4CCF6CC7F84517AFF17EC68FD647051F0B2]
+I (51017) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (51247) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (51247) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-934180
+I (54587) [DEBUG]: handle_packet: Received TCP packet, 934372 bytes from 1.48.0.1
+I (55067) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (59787) [DEBUG]: sign_and_send: Signed packet sent (934373 bytes)
+I (59787) [DEBUG]: handle_data: Block rows 0-934180 processed and WRITE sent
+I (61087) [DEBUG]: handle_packet: Received TCP packet, 188 bytes from 1.48.0.1
+I (61537) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (61757) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (61757) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+DISCOVER Verify      439.69      70.35   100.00     0.15     148.84       2.70        153.00          2.70       2.63     348.23
+TLS Connect         2407.43     385.19    64.16     0.00     184.06       2.70        187.96          2.92       3.89    1906.69
+TLS TX                 1.41       0.23      N/A      N/A     192.96       2.70        193.41          2.70       3.89       1.12
+TLS RX               197.62      31.62     1.93     0.22     189.90       2.70        191.67          2.70       2.01     156.52
+TASK Auth            442.11      70.74   100.00     0.49     189.86       2.70        194.02          2.70       3.89     350.15
+Allocation             0.02       0.00      N/A      N/A     189.86     930.71        189.86        930.71       3.89       0.01
+TLS TX                 2.63       0.42      N/A      N/A     193.46     930.71        193.46        930.71       3.89       2.08
+TLS TX                 2.58       0.41      N/A      N/A     193.32     930.71        193.32        930.71       3.89       2.05
+TLS RX              1858.67     297.39    61.18    13.62     189.51    1858.71        197.26       1858.71       2.15    1472.07
+Data Verify          475.99      76.16   100.00     0.00     189.46    1858.71        193.68       1858.71       3.89     376.98
+Data Copy             43.16       6.91      N/A      N/A     189.46    1858.71        189.46       1858.71       3.89      34.19
+Diffusion            214.40      34.30   100.00     0.00     189.46    1858.71        189.51       1858.71       3.89     169.81  Encrypt
+Chaotic             2486.36     397.82   100.00     0.26     189.51    1858.71        189.51       1858.71       3.89    1969.20  sub
+TLS TX              1629.65     260.74    54.61    17.33     196.08    3714.72        202.57       3714.72       3.89    1290.68
+TLS RX               195.46      31.27     1.88     0.22     189.74     930.71        191.50        930.71       2.15     154.81
+TLS TX                 2.58       0.41      N/A      N/A     193.14     930.71        193.14        930.71       3.89       2.04
