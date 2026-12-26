@@ -1,0 +1,1333 @@
+one worker - sub
++-----------------+-----------------+-----------------+-----------------+
+| MAC             | IP              | Subnet          | Broadcast       |
++-----------------+-----------------+-----------------+-----------------+
+| 90E5B1CC22C8    | 1.48.0.2        | 255.255.0.0     | 1.48.255.255    |
++-----------------+-----------------+-----------------+-----------------+
+I (6264) [DEBUG]: mesh_task: crypto keys loaded (mac=90E5B1CC22C8)
+I (18884) [DEBUG]: handle_packet: Received UDP packet, 195 bytes from 1.48.0.1
+I (19324) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (19334) [DEBUG]: handle_discover: Authenticated DISCOVER from B81F3FD0CC30
+I (19334) wifi:<ba-add>idx:0 (ifx:0, b8:1f:3f:d0:cc:31), tid:0, ssn:0, winSize:64
+I (21744) [DEBUG]: itcp_connect: TLS connected 1.48.0.1:8888 (peer=B81F3FD0CC30)
+I (21964) [DEBUG]: sign_and_send: Signed packet sent (192 bytes)
+I (21964) [DEBUG]: send_alive: ALIVE sent successfully (session=77E7211F39C7D65F652E7B18D8DE9248, task=-)
+I (21974) [DEBUG]: handle_discover: ALIVE sent to 1.48.0.1 (worker=90E5B1CC22C8)
+I (50834) [DEBUG]: handle_packet: Received TCP packet, 349 bytes from 1.48.0.1
+I (51284) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (51284) [DEBUG]: parse_task: PARAMS = [E,3FECE1F5257B0CCD,3.990000009536743,883285,1,8,1.48.0.1,8888,B81F3FD0CC30,0EB78E1D8F9F576133428E05F82CB0898785AD653FD22A48BC763814ABA56BA8]
+I (51514) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (51744) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (51744) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-883284
+I (54824) [DEBUG]: handle_packet: Received TCP packet, 883476 bytes from 1.48.0.1
+I (55304) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (59784) [DEBUG]: sign_and_send: Signed packet sent (883477 bytes)
+I (59784) [DEBUG]: handle_data: Block rows 0-883284 processed and WRITE sent
+I (61084) [DEBUG]: handle_packet: Received TCP packet, 188 bytes from 1.48.0.1
+I (61534) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (61754) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (61754) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+DISCOVER Verify      439.33      70.29   100.00     0.07     148.66       2.70        152.82          2.70       2.63     347.95
+TLS Connect         2411.72     385.88    64.29     0.15     183.89       2.70        187.82          2.92       3.94    1910.08
+TLS TX                 1.40       0.22      N/A      N/A     192.80       2.70        193.25          2.70       3.94       1.11
+TLS RX               210.45      33.67     1.79     0.19     189.73       2.70        191.50          2.70       2.02     166.68
+TASK Auth            440.36      70.46   100.00     0.10     189.69       2.70        193.86          2.70       3.94     348.77
+Allocation             0.02       0.00      N/A      N/A     189.69     866.71        189.69        866.71       3.94       0.01
+TLS TX                 2.64       0.42      N/A      N/A     193.29     866.71        193.29        866.71       3.94       2.09
+TLS TX                 2.57       0.41      N/A      N/A     193.15     866.71        193.15        866.71       3.94       2.03
+TLS RX              1611.51     257.84    66.43    14.82     189.34    1730.71        196.87       1730.71       2.22    1276.32
+Data Verify          473.55      75.77   100.00     0.75     189.29    1730.71        193.46       1730.71       3.94     375.05
+Data Copy             40.07       6.41      N/A      N/A     189.29    1730.71        189.29       1730.71       3.94      31.73
+Diffusion            201.54      32.25   100.00     0.76     189.29    1730.71        189.29       1730.71       3.94     159.62  Encrypt
+Chaotic             2350.75     376.12   100.00     0.03     189.29    1730.71        189.34       1730.71       3.94    1861.79  sub
+TLS TX              1548.79     247.81    52.24    17.54     194.14    3458.72        202.42       3458.72       3.94    1226.64
+TLS RX               220.75      35.32     1.71     0.21     189.57     866.71        191.34        866.71       2.22     174.84
+TLS TX                 2.51       0.40      N/A      N/A     192.98     866.71        192.98        866.71       3.94       1.99
+I (84584) [DEBUG]: handle_packet: Received TCP packet, 351 bytes from 1.48.0.1
+I (85034) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (85034) [DEBUG]: parse_task: PARAMS = [E,3FE78B3A9DD2E3AB,3.990000009536743,1004935,1,8,1.48.0.1,8888,B81F3FD0CC30,AA5E0C7A534059BFC04AC488D37974822CD60B1D4C74D3E3DA7032E951BCF73D]
+I (85264) [DEBUG]: sign_and_send: Signed packet sent (340 bytes)
+I (85494) [DEBUG]: sign_and_send: Signed packet sent (191 bytes)
+I (85494) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-1004934
+I (88844) [DEBUG]: handle_packet: Received TCP packet, 1005127 bytes from 1.48.0.1
+I (89334) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (94674) [DEBUG]: sign_and_send: Signed packet sent (1005128 bytes)
+I (94684) [DEBUG]: handle_data: Block rows 0-1004934 processed and WRITE sent
+I (95834) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (96284) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (96504) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (96504) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX               168.30      26.93     2.34     0.31     189.73       2.70        191.50          2.70       2.22     133.30
+TASK Auth            441.81      70.69   100.00     0.41     189.68       2.70        193.90          2.70       3.94     349.91
+Allocation             0.02       0.00      N/A      N/A     189.68     994.71        189.68        994.71       3.94       0.01
+TLS TX                 2.63       0.42      N/A      N/A     193.31     994.71        193.31        994.71       3.94       2.08
+TLS TX                 2.21       0.35      N/A      N/A     193.15     994.71        193.15        994.71       3.94       1.75
+TLS RX              1839.58     294.33    66.57    14.53     189.34    1986.71        196.66       1986.71       2.23    1456.95
+Data Verify          480.74      76.92   100.00     0.15     189.29    1986.71        193.50       1986.71       3.94     380.74
+Data Copy             45.45       7.27      N/A      N/A     189.29    1986.71        189.29       1986.71       3.94      35.99
+Diffusion            230.21      36.83   100.00     0.09     189.29    1986.71        189.34       1986.71       3.94     182.33  Encrypt
+Chaotic             2673.89     427.82   100.00     0.15     189.29    1986.71        189.34       1986.71       3.94    2117.72  sub
+TLS TX              2043.49     326.96    49.09    15.12     199.00    3970.72        204.70       3970.72       3.94    1618.45
+TLS RX               154.63      24.74     2.27     0.17     189.57     994.71        191.34        994.71       2.23     122.47
+TLS TX                 2.56       0.41      N/A      N/A     192.98     994.71        192.98        994.71       3.94       2.03
+I (117334) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (117784) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (117784) [DEBUG]: parse_task: PARAMS = [E,3FED0915E082F5A1,3.990000009536743,867357,1,8,1.48.0.1,8888,B81F3FD0CC30,056A3569466A8BAC1EF1C6F250D45B4230778E8CA0FFF1FFBACAB9A0B3AB0E31]
+I (118014) [DEBUG]: sign_and_send: Signed packet sent (339 bytes)
+I (118244) [DEBUG]: sign_and_send: Signed packet sent (191 bytes)
+I (118244) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-867356
+I (121384) [DEBUG]: handle_packet: Received TCP packet, 867549 bytes from 1.48.0.1
+I (121864) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (126274) [DEBUG]: sign_and_send: Signed packet sent (867550 bytes)
+I (126274) [DEBUG]: handle_data: Block rows 0-867356 processed and WRITE sent
+I (127584) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (128034) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (128254) [DEBUG]: sign_and_send: Signed packet sent (182 bytes)
+I (128254) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX               151.37      24.22     2.43     0.34     189.73       2.70        191.50          2.70       2.23     119.89
+TASK Auth            442.75      70.84   100.00     0.62     189.68       2.70        193.84          2.70       3.94     350.66
+Allocation             0.02       0.00      N/A      N/A     189.68     850.71        189.68        850.71       3.94       0.01
+TLS TX                 2.64       0.42      N/A      N/A     193.29     850.71        193.29        850.71       3.94       2.09
+TLS TX                 1.41       0.23      N/A      N/A     193.16     850.71        193.61        850.71       3.94       1.12
+TLS RX              1608.83     257.41    65.94    14.03     189.34    1698.71        196.62       1698.71       2.23    1274.19
+Data Verify          477.90      76.46   100.00     0.00     189.29    1698.71        193.48       1698.71       3.94     378.50
+Data Copy             39.22       6.28      N/A      N/A     189.29    1698.71        189.29       1698.71       3.94      31.06
+Diffusion            197.88      31.66   100.00     0.00     189.29    1698.71        189.29       1698.71       3.94     156.72  Encrypt
+Chaotic             2308.39     369.34   100.00     0.00     189.26    1698.71        189.34       1698.71       3.94    1828.25  sub
+TLS TX              1523.67     243.79    52.19    17.81     194.11    3394.72        202.38       3394.72       3.94    1206.75
+TLS RX               160.84      25.73     2.39     0.19     189.54     850.71        191.30        850.71       2.23     127.38
+TLS TX                 2.56       0.41      N/A      N/A     192.94     850.71        192.94        850.71       3.94       2.03
+
+
+
+two workers - sub
++-----------------+-----------------+-----------------+-----------------+
+| MAC             | IP              | Subnet          | Broadcast       |
++-----------------+-----------------+-----------------+-----------------+
+| 90E5B1CC22C8    | 1.48.0.3        | 255.255.0.0     | 1.48.255.255    |
++-----------------+-----------------+-----------------+-----------------+
+I (6264) [DEBUG]: mesh_task: crypto keys loaded (mac=90E5B1CC22C8)
+I (31404) [DEBUG]: handle_packet: Received UDP packet, 195 bytes from 1.48.0.1
+I (31844) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (31854) [DEBUG]: handle_discover: Authenticated DISCOVER from B81F3FD0CC30
+I (31854) wifi:<ba-add>idx:0 (ifx:0, b8:1f:3f:d0:cc:31), tid:0, ssn:0, winSize:64
+I (34264) [DEBUG]: itcp_connect: TLS connected 1.48.0.1:8888 (peer=B81F3FD0CC30)
+I (34494) [DEBUG]: sign_and_send: Signed packet sent (192 bytes)
+I (34494) [DEBUG]: send_alive: ALIVE sent successfully (session=4FBF0610FD31EB1FA3750A83CBB77ABE, task=-)
+I (34494) [DEBUG]: handle_discover: ALIVE sent to 1.48.0.1 (worker=90E5B1CC22C8)
+I (63354) [DEBUG]: handle_packet: Received TCP packet, 349 bytes from 1.48.0.1
+I (63804) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (63804) [DEBUG]: parse_task: PARAMS = [E,3FDF6E1F7715DB8E,3.990000009536743,993209,1,8,1.48.0.1,8888,B81F3FD0CC30,9B34B3F449BE586F7AF2172F012C0E6885790B98D301D3624AB0507C25DAA6D1]
+I (64034) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (64264) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (64264) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-496604
+I (67134) [DEBUG]: handle_packet: Received TCP packet, 496796 bytes from 1.48.0.1
+I (67604) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (70214) [DEBUG]: sign_and_send: Signed packet sent (496797 bytes)
+I (70214) [DEBUG]: handle_data: Block rows 0-496604 processed and WRITE sent
+I (71354) [DEBUG]: handle_packet: Received TCP packet, 188 bytes from 1.48.0.1
+I (71804) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (72024) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (72024) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+DISCOVER Verify      439.41      70.31   100.00     0.11     148.66       2.70        152.84          2.70       2.63     348.01
+TLS Connect         2416.19     386.59    64.46     0.00     183.88       2.70        187.80          2.92       3.93    1913.62
+TLS TX                 1.41       0.23      N/A      N/A     192.79       2.70        193.23          2.70       3.93       1.11
+TLS RX               205.57      32.89     1.87     0.22     189.73       2.70        191.50          2.70       2.02     162.81
+TASK Auth            441.61      70.66   100.00     0.38     189.69       2.70        193.86          2.70       3.93     349.75
+Allocation             0.02       0.00      N/A      N/A     189.69     490.71        189.69        490.71       3.93       0.01
+TLS TX                 2.60       0.42      N/A      N/A     193.29     490.71        193.29        490.71       3.93       2.06
+TLS TX                 2.56       0.41      N/A      N/A     193.15     490.71        193.15        490.71       3.93       2.03
+TLS RX               902.45     144.39    66.47    14.69     189.34     978.71        196.82        978.71       2.17     714.74
+Data Verify          462.22      73.96   100.00     0.85     189.29     978.71        193.48        978.71       3.93     366.08
+Data Copy             22.40       3.58      N/A      N/A     189.29     978.71        189.29        978.71       3.93      17.74
+Diffusion            113.02      18.08   100.00     2.67     189.29     978.71        189.29        978.71       3.93      89.51  Encrypt
+Chaotic             1321.56     211.45   100.00     0.12     189.29     978.71        189.34        978.71       3.93    1046.68  sub
+TLS TX               866.81     138.69    53.84    17.11     195.75    1954.72        202.40       1954.72       3.93     686.51
+TLS RX                13.46       2.15      N/A      N/A     189.57     490.71        191.34        490.71       2.17      10.66
+TLS TX                 2.56       0.41      N/A      N/A     192.98     490.71        192.98        490.71       3.93       2.03
+I (96104) [DEBUG]: handle_packet: Received TCP packet, 349 bytes from 1.48.0.1
+I (96554) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (96554) [DEBUG]: parse_task: PARAMS = [E,3FEBDC35CEB44B81,3.990000009536743,894465,1,8,1.48.0.1,8888,B81F3FD0CC30,7757B20E80DE5839E0C68A0BD0060E0C624F314F600B3EF9DDE8C80DA7A9CE98]
+I (96784) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (97014) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (97014) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-447232
+I (99854) [DEBUG]: handle_packet: Received TCP packet, 447425 bytes from 1.48.0.1
+I (100314) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (102704) [DEBUG]: sign_and_send: Signed packet sent (447425 bytes)
+I (102704) [DEBUG]: handle_data: Block rows 0-447232 processed and WRITE sent
+I (103604) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (104054) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (104274) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (104274) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX               188.82      30.21     2.39     0.61     189.73       2.70        191.50          2.70       2.17     149.55
+TASK Auth            439.93      70.39   100.00     0.00     189.69       2.70        193.85          2.70       3.93     348.42
+Allocation             0.02       0.00      N/A      N/A     189.69     442.71        189.69        442.71       3.93       0.01
+TLS TX                 2.44       0.39      N/A      N/A     193.53     442.71        193.53        442.71       3.93       1.93
+TLS TX                 1.42       0.23      N/A      N/A     193.10     442.71        193.55        442.71       3.93       1.12
+TLS RX               853.13     136.50    63.60    13.24     189.34     882.71        196.62        882.71       2.17     675.68
+Data Verify          456.94      73.11   100.00     0.00     189.29     882.71        193.46        882.71       3.93     361.90
+Data Copy             20.16       3.23      N/A      N/A     189.29     882.71        189.29        882.71       3.93      15.97
+Diffusion            101.85      16.30   100.00     1.81     189.29     882.71        189.29        882.71       3.93      80.66  Encrypt
+Chaotic             1190.66     190.51   100.00     0.06     189.29     882.71        189.34        882.71       3.93     943.00  sub
+TLS TX               796.69     127.47    53.80    17.11     194.14    1762.72        204.03       1762.72       3.93     630.98
+TLS RX                 8.02       1.28      N/A      N/A     189.57     442.71        191.34        442.71       2.17       6.35
+TLS TX                 2.56       0.41      N/A      N/A     192.98     442.71        192.98        442.71       3.93       2.03
+I (124104) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (124554) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (124554) [DEBUG]: parse_task: PARAMS = [E,3FCF0587C5F0389C,3.990000009536743,946510,1,8,1.48.0.1,8888,B81F3FD0CC30,CEA6AB490895E1DC09822B4B3B23053C4B36A9B97318E5074E9B058A48FDA61B]
+I (124784) [DEBUG]: sign_and_send: Signed packet sent (339 bytes)
+I (125014) [DEBUG]: sign_and_send: Signed packet sent (191 bytes)
+I (125014) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-473254
+I (130084) [DEBUG]: handle_packet: Received TCP packet, 473447 bytes from 1.48.0.1
+I (130544) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (133134) [DEBUG]: sign_and_send: Signed packet sent (473448 bytes)
+I (133134) [DEBUG]: handle_data: Block rows 0-473254 processed and WRITE sent
+I (134354) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (134804) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (135024) [DEBUG]: sign_and_send: Signed packet sent (182 bytes)
+I (135024) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX                27.49       4.40      N/A      N/A     189.73       2.70        191.50          2.70       2.17      21.77
+TASK Auth            441.50      70.64   100.00     0.35     189.66       2.70        193.84          2.70       3.93     349.67
+Allocation             0.01       0.00      N/A      N/A     189.66     466.71        189.66        466.71       3.93       0.01
+TLS TX                 2.64       0.42      N/A      N/A     193.25     466.71        193.25        466.71       3.93       2.09
+TLS TX                 1.37       0.22      N/A      N/A     193.06     466.71        193.51        466.71       3.93       1.09
+TLS RX               867.74     138.84    66.14    13.97     189.31     930.71        196.62        930.71       2.17     687.25
+Data Verify          459.44      73.51   100.00     0.00     189.26     930.71        193.45        930.71       3.93     363.87
+Data Copy             21.34       3.41      N/A      N/A     189.26     930.71        189.26        930.71       3.93      16.90
+Diffusion            107.81      17.25   100.00     0.00     189.26     930.71        189.26        930.71       3.93      85.38  Encrypt
+Chaotic             1259.61     201.54   100.00     0.00     189.26     930.71        189.31        930.71       3.93     997.61  sub
+TLS TX               908.92     145.43    48.23    15.63     198.96    1858.72        202.38       1858.72       3.93     719.87
+TLS RX                37.84       6.05      N/A      N/A     189.54     466.71        191.30        466.71       2.17      29.97
+TLS TX                 2.56       0.41      N/A      N/A     192.95     466.71        192.95        466.71       3.93       2.03
+
+
+
+three worker - sub
++-----------------+-----------------+-----------------+-----------------+
+| MAC             | IP              | Subnet          | Broadcast       |
++-----------------+-----------------+-----------------+-----------------+
+| 90E5B1CC22C8    | 1.48.0.4        | 255.255.0.0     | 1.48.255.255    |
++-----------------+-----------------+-----------------+-----------------+
+I (6254) [DEBUG]: mesh_task: crypto keys loaded (mac=90E5B1CC22C8)
+I (36334) [DEBUG]: handle_packet: Received UDP packet, 195 bytes from 1.48.0.1
+I (36784) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (36784) [DEBUG]: handle_discover: Authenticated DISCOVER from B81F3FD0CC30
+I (36784) wifi:<ba-add>idx:0 (ifx:0, b8:1f:3f:d0:cc:31), tid:0, ssn:0, winSize:64
+I (39194) [DEBUG]: itcp_connect: TLS connected 1.48.0.1:8888 (peer=B81F3FD0CC30)
+I (39424) [DEBUG]: sign_and_send: Signed packet sent (192 bytes)
+I (39424) [DEBUG]: send_alive: ALIVE sent successfully (session=AC7966CA994B104DB250CDD741CE3A27, task=-)
+I (39424) [DEBUG]: handle_discover: ALIVE sent to 1.48.0.1 (worker=90E5B1CC22C8)
+I (68784) [DEBUG]: handle_packet: Received TCP packet, 349 bytes from 1.48.0.1
+I (69234) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (69234) [DEBUG]: parse_task: PARAMS = [E,3FB53222D1821458,3.990000009536743,983216,1,8,1.48.0.1,8888,B81F3FD0CC30,EA47B01EC652A1EA1F6534B2A64F89534AC6D24068C05ABE7D48999E610F40BA]
+I (69464) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (69694) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (69694) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-327738
+I (72284) [DEBUG]: handle_packet: Received TCP packet, 327930 bytes from 1.48.0.1
+I (72744) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (74654) [DEBUG]: sign_and_send: Signed packet sent (327931 bytes)
+I (74654) [DEBUG]: handle_data: Block rows 0-327738 processed and WRITE sent
+I (78034) [DEBUG]: handle_packet: Received TCP packet, 188 bytes from 1.48.0.1
+I (78484) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (78704) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (78704) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+DISCOVER Verify      439.77      70.36   100.00     0.17     148.66       2.70        152.82          2.70       2.63     348.30
+TLS Connect         2416.09     386.57    64.38     0.00     183.88       2.70        187.80          2.92       3.93    1913.54
+TLS TX                 1.39       0.22      N/A      N/A     192.79       2.70        193.23          2.70       3.93       1.10
+TLS RX               196.25      31.40     1.92     0.00     189.72       2.70        191.49          2.70       2.02     155.43
+TASK Auth            441.87      70.70   100.00     0.44     189.68       2.70        193.88          2.70       3.93     349.96
+Allocation             0.02       0.00      N/A      N/A     189.68     330.71        189.68        330.71       3.93       0.01
+TLS TX                 2.59       0.42      N/A      N/A     193.27     330.71        193.27        330.71       3.93       2.05
+TLS TX                 2.60       0.42      N/A      N/A     193.12     330.71        193.12        330.71       3.93       2.06
+TLS RX               613.97      98.24    64.66    13.83     189.33     658.71        196.64        658.71       2.23     486.26
+Data Verify          453.03      72.49   100.00     0.67     189.28     658.71        193.50        658.71       3.93     358.80
+Data Copy             14.74       2.36      N/A      N/A     189.28     658.71        189.28        658.71       3.93      11.67
+Diffusion             74.44      11.91      N/A      N/A     189.28     658.71        189.28        658.71       3.93      58.95  Encrypt
+Chaotic              872.37     139.58   100.00     0.27     189.28     658.71        189.33        658.71       3.93     690.92  sub
+TLS TX               683.47     109.35    41.88    15.04     194.12    1314.72        202.39       1314.72       3.93     541.31
+TLS RX               231.39      37.02     1.66     0.21     189.56     330.71        191.32        330.71       2.23     183.26
+TLS TX                 2.59       0.42      N/A      N/A     192.95     330.71        192.95        330.71       3.93       2.05
+I (103534) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (103984) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (103984) [DEBUG]: parse_task: PARAMS = [E,3FE98FE0641376DF,3.990000009536743,878421,1,8,1.48.0.1,8888,B81F3FD0CC30,D34380B1CDB3612A2973222A908CB9D98B4273F952D8021E4D374866C7A30CC3]
+I (104214) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (104444) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (104444) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-292806
+I (107014) [DEBUG]: handle_packet: Received TCP packet, 292999 bytes from 1.48.0.1
+I (107474) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (109414) [DEBUG]: sign_and_send: Signed packet sent (292999 bytes)
+I (109414) [DEBUG]: handle_data: Block rows 0-292806 processed and WRITE sent
+I (112784) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (113234) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (113454) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (113454) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX               131.32      21.01     2.93     0.28     189.72       2.70        191.49          2.70       2.23     104.01
+TASK Auth            442.38      70.78   100.00     0.54     189.68       2.70        193.88          2.70       3.93     350.36
+Allocation             0.02       0.00      N/A      N/A     189.68     290.71        189.68        290.71       3.93       0.01
+TLS TX                 2.63       0.42      N/A      N/A     193.27     290.71        193.27        290.71       3.93       2.08
+TLS TX                 1.41       0.23      N/A      N/A     193.12     290.71        193.57        290.71       3.93       1.11
+TLS RX               531.06      84.97    67.04    14.46     189.33     578.71        197.09        578.71       2.23     420.60
+Data Verify          451.35      72.22   100.00     0.39     189.28     578.71        193.48        578.71       3.93     357.47
+Data Copy             13.15       2.10      N/A      N/A     189.28     578.71        189.28        578.71       3.93      10.42
+Diffusion             67.44      10.79      N/A      N/A     189.28     578.71        189.33        578.71       3.93      53.41  Encrypt
+Chaotic              778.72     124.60   100.00     1.12     189.28     578.71        189.33        578.71       3.93     616.74  sub
+TLS TX               822.00     131.52    30.68    11.10     198.98    1154.72        202.37       1154.72       3.93     651.03
+TLS RX               165.03      26.41     2.23     0.27     189.56     290.71        191.32        290.71       2.23     130.71
+TLS TX                 2.57       0.41      N/A      N/A     192.95     290.71        192.95        290.71       3.93       2.03
+I (131784) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (132234) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (132234) [DEBUG]: parse_task: PARAMS = [E,3FDFC6A616214292,3.990000009536743,886481,1,8,1.48.0.1,8888,B81F3FD0CC30,3E46C3EA97605D9DE147B76FCF2596E7BCF0D81ADE5F436B89FAE66219221989]
+I (132464) [DEBUG]: sign_and_send: Signed packet sent (339 bytes)
+I (132694) [DEBUG]: sign_and_send: Signed packet sent (191 bytes)
+I (132694) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-295493
+I (135284) [DEBUG]: handle_packet: Received TCP packet, 295686 bytes from 1.48.0.1
+I (135744) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (137494) [DEBUG]: sign_and_send: Signed packet sent (295687 bytes)
+I (137494) [DEBUG]: handle_data: Block rows 0-295493 processed and WRITE sent
+I (140284) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (140734) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (140954) [DEBUG]: sign_and_send: Signed packet sent (182 bytes)
+I (140954) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX               216.55      34.65     2.09     0.00     189.69       2.70        191.46          2.70       2.23     171.50
+TASK Auth            440.21      70.43   100.00     0.05     189.64       2.70        193.86          2.70       3.93     348.65
+Allocation             0.01       0.00      N/A      N/A     189.64     298.71        189.64        298.71       3.93       0.01
+TLS TX                 2.64       0.42      N/A      N/A     193.24     298.71        193.24        298.71       3.93       2.09
+TLS TX                 1.39       0.22      N/A      N/A     193.05     298.71        193.50        298.71       3.93       1.10
+TLS RX               640.52     102.48    55.98    11.41     189.30     594.71        197.03        594.71       2.23     507.29
+Data Verify          450.82      72.13   100.00     0.20     189.25     594.71        193.45        594.71       3.93     357.05
+Data Copy             13.28       2.12      N/A      N/A     189.25     594.71        189.25        594.71       3.93      10.52
+Diffusion             67.19      10.75      N/A      N/A     189.25     594.71        189.25        594.71       3.93      53.22  Encrypt
+Chaotic              785.99     125.76   100.00     0.76     189.25     594.71        189.30        594.71       3.93     622.51  sub
+TLS TX               619.28      99.09    41.33    15.67     195.69    1186.72        202.34       1186.72       3.93     490.47
+TLS RX                16.29       2.61      N/A      N/A     189.53     298.71        191.30        298.71       2.23      12.90
+TLS TX                 2.57       0.41      N/A      N/A     192.92     298.71        192.92        298.71       3.93       2.04
+
+
+
+
+four workers - sub
++-----------------+-----------------+-----------------+-----------------+
+| MAC             | IP              | Subnet          | Broadcast       |
++-----------------+-----------------+-----------------+-----------------+
+| 90E5B1CC22C8    | 1.48.0.5        | 255.255.0.0     | 1.48.255.255    |
++-----------------+-----------------+-----------------+-----------------+
+I (6277) [DEBUG]: mesh_task: crypto keys loaded (mac=90E5B1CC22C8)
+I (12767) [DEBUG]: handle_packet: Received UDP packet, 195 bytes from 1.48.0.1
+I (13207) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (13217) [DEBUG]: handle_discover: Authenticated DISCOVER from B81F3FD0CC30
+I (13217) wifi:<ba-add>idx:0 (ifx:0, b8:1f:3f:d0:cc:31), tid:0, ssn:0, winSize:64
+I (15637) [DEBUG]: itcp_connect: TLS connected 1.48.0.1:8888 (peer=B81F3FD0CC30)
+I (15857) [DEBUG]: sign_and_send: Signed packet sent (192 bytes)
+I (15857) [DEBUG]: send_alive: ALIVE sent successfully (session=774D3B0BD0D4A28169ED134E9C36F101, task=-)
+I (15857) [DEBUG]: handle_discover: ALIVE sent to 1.48.0.1 (worker=90E5B1CC22C8)
+I (45217) [DEBUG]: handle_packet: Received TCP packet, 349 bytes from 1.48.0.1
+I (45667) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (45667) [DEBUG]: parse_task: PARAMS = [E,3FDF931759C0781E,3.990000009536743,938213,1,8,1.48.0.1,8888,B81F3FD0CC30,23769757A0B7733BE2E0B1B46AAD66368E534070F9E4A27468C4078B01327D0F]
+I (45897) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (46127) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (46127) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-234553
+I (49717) [DEBUG]: handle_packet: Received TCP packet, 234745 bytes from 1.48.0.1
+I (50167) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (51607) [DEBUG]: sign_and_send: Signed packet sent (234746 bytes)
+I (51607) [DEBUG]: handle_data: Block rows 0-234553 processed and WRITE sent
+I (55467) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (55917) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (56137) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (56137) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+DISCOVER Verify      439.41      70.31   100.00     0.09     148.66       2.70        152.84          2.70       2.63     348.01
+TLS Connect         2417.43     386.79    64.45     0.00     183.88       2.70        187.79          2.92       3.88    1914.60
+TLS TX                 1.40       0.22      N/A      N/A     192.79       2.70        193.23          2.70       3.88       1.11
+TLS RX               196.93      31.51     1.93     0.21     189.72       2.70        191.49          2.70       2.02     155.97
+TASK Auth            442.35      70.78   100.00     0.54     189.68       2.70        193.83          2.70       3.88     350.34
+Allocation             0.02       0.00      N/A      N/A     189.68     234.71        189.68        234.71       3.88       0.01
+TLS TX                 2.63       0.42      N/A      N/A     193.28     234.71        193.28        234.71       3.88       2.08
+TLS TX                 2.52       0.40      N/A      N/A     193.14     234.71        193.14        234.71       3.88       2.00
+TLS RX               595.23      95.24    47.72     9.89     189.33     466.71        196.64        466.71       2.23     471.42
+Data Verify          449.71      71.95   100.00     0.00     189.28     466.71        193.48        466.71       3.88     356.17
+Data Copy             10.70       1.71      N/A      N/A     189.28     466.71        189.28        466.71       3.88       8.47
+Diffusion             53.33       8.53      N/A      N/A     189.28     466.71        189.28        466.71       3.88      42.24  Encrypt
+Chaotic              624.24      99.88   100.00     0.68     189.28     466.71        189.33        466.71       3.88     494.40  sub
+TLS TX               488.37      78.14    42.57    14.76     195.73     930.72        202.38        930.72       3.88     386.79
+TLS RX               208.05      33.29     1.81     0.22     189.56     234.71        191.32        234.71       2.23     164.78
+TLS TX                 2.56       0.41      N/A      N/A     192.96     234.71        192.96        234.71       3.88       2.03
+I (75967) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (76417) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (76417) [DEBUG]: parse_task: PARAMS = [E,3FD568BE7406E9AA,3.990000009536743,900861,1,8,1.48.0.1,8888,B81F3FD0CC30,B853AE1C09A5F86B641603474EF620B183C7714AEB5BECF025EA5E6550367EB0]
+I (76647) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (76877) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (76877) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-225215
+I (81967) [DEBUG]: handle_packet: Received TCP packet, 225408 bytes from 1.48.0.1
+I (82417) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (83817) [DEBUG]: sign_and_send: Signed packet sent (225408 bytes)
+I (83817) [DEBUG]: handle_data: Block rows 0-225215 processed and WRITE sent
+I (87217) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (87667) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (87887) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (87887) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX               229.69      36.75     1.67     0.21     189.72       2.70        191.49          2.70       2.23     181.91
+TASK Auth            441.70      70.67   100.00     0.60     189.68       2.70        193.83          2.70       3.88     349.83
+Allocation             0.02       0.00      N/A      N/A     189.68     222.71        189.68        222.71       3.88       0.01
+TLS TX                 2.57       0.41      N/A      N/A     193.28     222.71        193.28        222.71       3.88       2.03
+TLS TX                 1.41       0.23      N/A      N/A     193.08     222.71        193.53        222.71       3.88       1.11
+TLS RX               589.72      94.36    46.75    10.54     189.54     446.71        196.64        446.71       2.23     467.06
+Data Verify          449.12      71.86   100.00     0.00     189.28     446.71        193.48        446.71       3.88     355.71
+Data Copy             10.27       1.64      N/A      N/A     189.28     446.71        189.28        446.71       3.88       8.13
+Diffusion             51.22       8.20      N/A      N/A     189.28     446.71        189.28        446.71       3.88      40.57  Encrypt
+Chaotic              599.46      95.91   100.00     0.00     189.28     446.71        189.33        446.71       3.88     474.77  sub
+TLS TX               475.59      76.09    42.31    14.72     195.73     894.72        202.52        894.72       3.88     376.67
+TLS RX               213.75      34.20     1.74     0.19     189.56     222.71        191.32        222.71       2.23     169.29
+TLS TX                 2.57       0.41      N/A      N/A     192.96     222.71        192.96        222.71       3.88       2.04
+I (109217) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (109667) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (109667) [DEBUG]: parse_task: PARAMS = [E,3FECEE2F3ED5050F,3.990000009536743,938881,1,8,1.48.0.1,8888,B81F3FD0CC30,F8DF2D71F07318AF285CC9CFACC051502E33EBFD17734E8E61EB238BAD52D9DD]
+I (109897) [DEBUG]: sign_and_send: Signed packet sent (339 bytes)
+I (110127) [DEBUG]: sign_and_send: Signed packet sent (191 bytes)
+I (110127) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-234720
+I (115177) [DEBUG]: handle_packet: Received TCP packet, 234913 bytes from 1.48.0.1
+I (115627) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (117067) [DEBUG]: sign_and_send: Signed packet sent (234914 bytes)
+I (117067) [DEBUG]: handle_data: Block rows 0-234720 processed and WRITE sent
+I (120467) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (120917) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (121137) [DEBUG]: sign_and_send: Signed packet sent (182 bytes)
+I (121137) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX               197.96      31.67     1.85     0.25     189.72       2.70        191.49          2.70       2.23     156.78
+TASK Auth            443.07      70.89   100.00     0.69     189.68       2.70        193.83          2.70       3.88     350.91
+Allocation             0.02       0.00      N/A      N/A     189.68     234.71        189.68        234.71       3.88       0.01
+TLS TX                 2.62       0.42      N/A      N/A     193.28     234.71        193.28        234.71       3.88       2.08
+TLS TX                 1.41       0.23      N/A      N/A     193.08     234.71        193.53        234.71       3.88       1.11
+TLS RX               516.97      82.72    57.12    11.15     189.33     466.71        197.02        466.71       2.23     409.44
+Data Verify          449.52      71.92   100.00     0.00     189.28     466.71        193.49        466.71       3.88     356.02
+Data Copy             10.71       1.71      N/A      N/A     189.28     466.71        189.28        466.71       3.88       8.48
+Diffusion             53.95       8.63      N/A      N/A     189.28     466.71        189.33        466.71       3.88      42.73  Encrypt
+Chaotic              624.54      99.93   100.00     0.73     189.28     466.71        189.33        466.71       3.88     494.63  sub
+TLS TX               491.99      78.72    43.23    13.89     198.99     930.72        202.39        930.72       3.88     389.66
+TLS RX               183.34      29.33     2.07     0.23     189.56     234.71        191.32        234.71       2.23     145.20
+TLS TX                 2.57       0.41      N/A      N/A     192.96     234.71        192.96        234.71       3.88       2.04
+
+
+
+
+five workers - sub
++-----------------+-----------------+-----------------+-----------------+
+| MAC             | IP              | Subnet          | Broadcast       |
++-----------------+-----------------+-----------------+-----------------+
+| 90E5B1CC22C8    | 1.48.0.6        | 255.255.0.0     | 1.48.255.255    |
++-----------------+-----------------+-----------------+-----------------+
+I (6277) [DEBUG]: mesh_task: crypto keys loaded (mac=90E5B1CC22C8)
+I (30587) [DEBUG]: handle_packet: Received UDP packet, 195 bytes from 1.48.0.1
+I (31027) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (31037) [DEBUG]: handle_discover: Authenticated DISCOVER from B81F3FD0CC30
+I (31037) wifi:<ba-add>idx:0 (ifx:0, b8:1f:3f:d0:cc:31), tid:0, ssn:0, winSize:64
+I (37037) [DEBUG]: itcp_connect: TLS connected 1.48.0.1:8888 (peer=B81F3FD0CC30)
+I (37257) [DEBUG]: sign_and_send: Signed packet sent (192 bytes)
+I (37257) [DEBUG]: send_alive: ALIVE sent successfully (session=F38D4F077E2ACDCFA0AAF909939AA40C, task=-)
+I (37267) [DEBUG]: handle_discover: ALIVE sent to 1.48.0.1 (worker=90E5B1CC22C8)
+I (63037) [DEBUG]: handle_packet: Received TCP packet, 355 bytes from 1.48.0.1
+I (63487) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (63487) [DEBUG]: parse_task: PARAMS = [E,3F9E2C6E193D0CA8,3.990000009536743,1012641,1,8,1.48.0.1,8888,B81F3FD0CC30,C1850F9FB16B001872FB8F10B7A81338B5C834351828A3E66C2C1AC721DCF656]
+I (63717) [DEBUG]: sign_and_send: Signed packet sent (344 bytes)
+I (63947) [DEBUG]: sign_and_send: Signed packet sent (195 bytes)
+I (63947) [DEBUG]: handle_task: TASK 2 accepted, bytes 202529-405057
+I (68847) [DEBUG]: handle_packet: Received TCP packet, 202725 bytes from 1.48.0.1
+I (69307) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (71087) [DEBUG]: sign_and_send: Signed packet sent (202726 bytes)
+I (71087) [DEBUG]: handle_data: Block rows 202529-405057 processed and WRITE sent
+I (76787) [DEBUG]: handle_packet: Received TCP packet, 194 bytes from 1.48.0.1
+I (77237) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (77457) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (77457) [DEBUG]: handle_ok: TASK 2 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+DISCOVER Verify      438.61      70.18   100.00     0.00     148.66       2.70        152.84          2.70       2.63     347.38
+TLS Connect         6003.14     960.50    26.17     0.09     183.88       2.70        187.80          2.92       3.86    4754.49
+TLS TX                 1.42       0.23      N/A      N/A     192.78       2.70        193.23          2.70       3.86       1.12
+TLS RX               194.66      31.15     1.96     0.21     189.72       2.70        191.48          2.70       2.02     154.17
+TASK Auth            441.94      70.71   100.00     0.45     189.67       2.70        193.87          2.70       3.86     350.02
+Allocation             0.02       0.00      N/A      N/A     189.67     202.71        189.67        202.71       3.86       0.01
+TLS TX                 2.63       0.42      N/A      N/A     193.30     202.71        193.30        202.71       3.86       2.09
+TLS TX                 2.25       0.36      N/A      N/A     193.14     202.71        193.14        202.71       3.86       1.79
+TLS RX               366.94      58.71    67.34    14.92     189.32     402.71        196.78        402.71       2.23     290.61
+Data Verify          450.55      72.09   100.00     0.12     189.28     402.71        193.48        402.71       3.86     356.83
+Data Copy              9.22       1.48      N/A      N/A     189.28     402.71        189.28        402.71       3.86       7.30
+Diffusion             45.84       7.34      N/A      N/A     189.28     402.71        189.28        402.71       3.86      36.31  Encrypt
+Chaotic              538.76      86.20   100.00     0.00     189.28     402.71        189.32        402.71       3.86     426.70  sub
+TLS TX               934.26     149.48    19.16     7.18     200.61     802.72        202.40        802.72       3.86     739.93
+TLS RX               121.62      19.46     2.95     0.37     189.55     202.71        191.32        202.71       2.23      96.32
+TLS TX                 2.56       0.41      N/A      N/A     192.96     202.71        192.96        202.71       3.86       2.03
+I (99287) [DEBUG]: handle_packet: Received TCP packet, 355 bytes from 1.48.0.1
+I (99737) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (99737) [DEBUG]: parse_task: PARAMS = [E,3FC43D2DDB25BF1C,3.990000009536743,896136,1,8,1.48.0.1,8888,B81F3FD0CC30,C238C7648F33A84741A57EBA3F13CAAFA78D91595B416563195C7F9DE24CD9CB]
+I (99967) [DEBUG]: sign_and_send: Signed packet sent (343 bytes)
+I (100197) [DEBUG]: sign_and_send: Signed packet sent (195 bytes)
+I (100197) [DEBUG]: handle_task: TASK 2 accepted, bytes 179228-358455
+I (104127) [DEBUG]: handle_packet: Received TCP packet, 179425 bytes from 1.48.0.1
+I (104577) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (106187) [DEBUG]: sign_and_send: Signed packet sent (179425 bytes)
+I (106187) [DEBUG]: handle_data: Block rows 179228-358455 processed and WRITE sent
+I (112037) [DEBUG]: handle_packet: Received TCP packet, 194 bytes from 1.48.0.1
+I (112487) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (112707) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (112707) [DEBUG]: handle_ok: TASK 2 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX                93.70      14.99      N/A      N/A     189.72       2.70        191.48          2.70       2.23      74.21
+TASK Auth            442.63      70.82   100.00     0.59     189.67       2.70        193.86          2.70       3.86     350.56
+Allocation             0.02       0.00      N/A      N/A     189.67     178.71        189.67        178.71       3.86       0.01
+TLS TX                 2.63       0.42      N/A      N/A     193.30     178.71        193.30        178.71       3.86       2.08
+TLS TX                 1.34       0.21      N/A      N/A     193.09     178.71        193.54        178.71       3.86       1.06
+TLS RX               321.04      51.37    67.30    13.36     189.32     354.71        196.64        354.71       2.23     254.26
+Data Verify          449.01      71.84   100.00     0.00     189.28     354.71        193.50        354.71       3.86     355.61
+Data Copy              8.14       1.30      N/A      N/A     189.28     354.71        189.28        354.71       3.86       6.45
+Diffusion             40.67       6.51      N/A      N/A     189.28     354.71        189.28        354.71       3.86      32.21  Encrypt
+Chaotic              476.62      76.26   100.00     0.00     189.28     354.71        189.32        354.71       3.86     377.48  sub
+TLS TX               831.07     132.97    18.79     6.31     194.13     706.72        202.38        706.72       3.86     658.21
+TLS RX                43.48       6.96      N/A      N/A     189.55     178.71        191.32        178.71       2.23      34.44
+TLS TX                 2.57       0.41      N/A      N/A     192.96     178.71        192.96        178.71       3.86       2.03
+I (134037) [DEBUG]: handle_packet: Received TCP packet, 355 bytes from 1.48.0.1
+I (134487) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (134487) [DEBUG]: parse_task: PARAMS = [E,3FB087E7D8A406BD,3.990000009536743,878947,1,8,1.48.0.1,8888,B81F3FD0CC30,E2828553FB658BFA55E108F39B0A8DB63EC3D0466BB145B0AB85E1890B8F63C9]
+I (134717) [DEBUG]: sign_and_send: Signed packet sent (344 bytes)
+I (134947) [DEBUG]: sign_and_send: Signed packet sent (196 bytes)
+I (134947) [DEBUG]: handle_task: TASK 2 accepted, bytes 175790-351579
+I (139117) [DEBUG]: handle_packet: Received TCP packet, 175987 bytes from 1.48.0.1
+I (139567) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (141037) [DEBUG]: sign_and_send: Signed packet sent (175988 bytes)
+I (141037) [DEBUG]: handle_data: Block rows 175790-351579 processed and WRITE sent
+I (148037) [DEBUG]: handle_packet: Received TCP packet, 194 bytes from 1.48.0.1
+I (148487) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (148707) [DEBUG]: sign_and_send: Signed packet sent (182 bytes)
+I (148707) [DEBUG]: handle_ok: TASK 2 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX                27.07       4.33      N/A      N/A     189.69       2.70        191.45          2.70       2.23      21.44
+TASK Auth            441.37      70.62   100.00     0.33     189.64       2.70        193.82          2.70       3.86     349.57
+Allocation             0.02       0.00      N/A      N/A     189.64     174.71        189.64        174.71       3.86       0.01
+TLS TX                 2.62       0.42      N/A      N/A     193.25     174.71        193.25        174.71       3.86       2.07
+TLS TX                 1.33       0.21      N/A      N/A     193.05     174.71        193.50        174.71       3.86       1.05
+TLS RX               490.53      78.49    43.70     8.90     189.29     346.71        196.48        346.71       2.23     388.50
+Data Verify          449.44      71.91   100.00     0.00     189.25     346.71        193.43        346.71       3.86     355.96
+Data Copy              7.98       1.28      N/A      N/A     189.25     346.71        189.25        346.71       3.86       6.32
+Diffusion             39.78       6.37      N/A      N/A     189.25     346.71        189.25        346.71       3.86      31.51  Encrypt
+Chaotic              467.50      74.80   100.00     0.00     189.25     346.71        189.29        346.71       3.86     370.26  sub
+TLS TX               703.28     112.53    21.88     7.39     194.09     690.72        202.36        690.72       3.86     557.00
+TLS RX               204.62      32.74     1.80     0.20     189.52     174.71        191.29        174.71       2.23     162.06
+TLS TX                 2.63       0.42      N/A      N/A     192.93     174.71        192.93        174.71       3.86       2.08
+
+
+
+six workers - sub
++-----------------+-----------------+-----------------+-----------------+
+| MAC             | IP              | Subnet          | Broadcast       |
++-----------------+-----------------+-----------------+-----------------+
+| 90E5B1CC22C8    | 1.48.0.7        | 255.255.0.0     | 1.48.255.255    |
++-----------------+-----------------+-----------------+-----------------+
+I (6267) [DEBUG]: mesh_task: crypto keys loaded (mac=90E5B1CC22C8)
+I (20737) [DEBUG]: handle_packet: Received UDP packet, 195 bytes from 1.48.0.1
+I (21187) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (21187) [DEBUG]: handle_discover: Authenticated DISCOVER from B81F3FD0CC30
+I (21187) wifi:<ba-add>idx:0 (ifx:0, b8:1f:3f:d0:cc:31), tid:0, ssn:0, winSize:64
+I (23597) [DEBUG]: itcp_connect: TLS connected 1.48.0.1:8888 (peer=B81F3FD0CC30)
+I (23827) [DEBUG]: sign_and_send: Signed packet sent (192 bytes)
+I (23827) [DEBUG]: send_alive: ALIVE sent successfully (session=15A21236458B19B97D30C07B66F74E4E, task=-)
+I (23827) [DEBUG]: handle_discover: ALIVE sent to 1.48.0.1 (worker=90E5B1CC22C8)
+I (53187) [DEBUG]: handle_packet: Received TCP packet, 349 bytes from 1.48.0.1
+I (53637) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (53637) [DEBUG]: parse_task: PARAMS = [E,3FDB09248284415E,3.990000009536743,986799,1,8,1.48.0.1,8888,B81F3FD0CC30,1E4F8AA29AA5322C92AD69D35830492BF1D0C83662B55015B8D20B7EEAD44D2E]
+I (53867) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (54097) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (54097) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-164466
+I (57437) [DEBUG]: handle_packet: Received TCP packet, 164658 bytes from 1.48.0.1
+I (57887) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (59067) [DEBUG]: sign_and_send: Signed packet sent (164659 bytes)
+I (59067) [DEBUG]: handle_data: Block rows 0-164466 processed and WRITE sent
+I (67437) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (67887) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (68107) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (68107) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+DISCOVER Verify      440.33      70.45   100.00     1.11     148.66       2.70        152.82          2.70       2.63     348.74
+TLS Connect         2413.22     386.12    64.23     0.00     183.89       2.70        187.81          2.92       3.86    1911.27
+TLS TX                 1.41       0.23      N/A      N/A     192.80       2.70        193.25          2.70       3.86       1.12
+TLS RX               191.83      30.69     1.98     0.22     189.73       2.70        191.49          2.70       2.02     151.93
+TASK Auth            442.16      70.75   100.00     0.49     189.68       2.70        193.90          2.70       3.86     350.19
+Allocation             0.02       0.00      N/A      N/A     189.68     166.71        189.68        166.71       3.86       0.01
+TLS TX                 2.60       0.42      N/A      N/A     193.29     166.71        193.29        166.71       3.86       2.06
+TLS TX                 2.59       0.42      N/A      N/A     193.14     166.71        193.14        166.71       3.86       2.05
+TLS RX               343.01      54.88    58.28    11.87     189.33     330.71        196.64        330.71       2.20     271.67
+Data Verify          447.20      71.55   100.00     0.00     189.29     330.71        193.50        330.71       3.86     354.18
+Data Copy              7.47       1.20      N/A      N/A     189.29     330.71        189.29        330.71       3.86       5.91
+Diffusion             37.41       5.99      N/A      N/A     189.29     330.71        189.29        330.71       3.86      29.63  Encrypt
+Chaotic              438.25      70.12   100.00     1.95     189.29     330.71        191.10        330.71       3.86     347.09  sub
+TLS TX               449.49      71.92    32.35    12.17     195.72     658.72        202.39        658.72       3.86     356.00
+TLS RX               107.09      17.13     3.24     0.07     189.56     166.71        191.33        166.71       2.20      84.81
+TLS TX                 2.57       0.41      N/A      N/A     192.97     166.71        193.21        166.71       3.86       2.03
+I (91437) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (91887) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (91887) [DEBUG]: parse_task: PARAMS = [E,3FAE07EFFBF674D0,3.990000009536743,897722,1,8,1.48.0.1,8888,B81F3FD0CC30,39047651DF6F6610F4C9A2D32A3DBFB881B8A9B39EB32A462120A573F2B8365C]
+I (92117) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (92347) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (92347) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-149620
+I (95767) [DEBUG]: handle_packet: Received TCP packet, 149813 bytes from 1.48.0.1
+I (96217) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (97227) [DEBUG]: sign_and_send: Signed packet sent (149813 bytes)
+I (97227) [DEBUG]: handle_data: Block rows 0-149620 processed and WRITE sent
+I (105937) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (106387) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (106607) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (106607) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX                40.66       6.51      N/A      N/A     189.73       2.70        191.49          2.70       2.20      32.20
+TASK Auth            441.13      70.58   100.00     0.26     189.68       2.70        193.92          2.70       3.86     349.37
+Allocation             0.02       0.00      N/A      N/A     189.68     150.71        189.68        150.71       3.86       0.01
+TLS TX                 2.65       0.42      N/A      N/A     193.29     150.71        193.29        150.71       3.86       2.10
+TLS TX                 1.32       0.21      N/A      N/A     193.10     150.71        193.55        150.71       3.86       1.04
+TLS RX               268.18      42.91    68.26    13.14     189.33     298.71        196.64        298.71       2.20     212.40
+Data Verify          448.35      71.74   100.00     0.00     189.29     298.71        193.50        298.71       3.86     355.09
+Data Copy              6.77       1.08      N/A      N/A     189.29     298.71        189.29        298.71       3.86       5.36
+Diffusion             33.73       5.40      N/A      N/A     189.29     298.71        189.29        298.71       3.86      26.72  Encrypt
+Chaotic              398.24      63.72   100.00     0.00     189.29     298.71        189.33        298.71       3.86     315.41  sub
+TLS TX               319.46      51.11    43.83    14.16     194.14     594.72        202.39        594.72       3.86     253.01
+TLS RX               205.99      32.96     1.80     0.21     189.56     150.71        191.33        150.71       2.20     163.14
+TLS TX                 2.39       0.38      N/A      N/A     193.21     150.71        193.21        150.71       3.86       1.89
+I (128437) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (128887) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (128887) [DEBUG]: parse_task: PARAMS = [E,3FE7638E0796F749,3.990000009536743,869413,1,8,1.48.0.1,8888,B81F3FD0CC30,784A41D5D65D36D13A9C028CF3D218620DD72F793DA0A1631BAB73C5D209334B]
+I (129117) [DEBUG]: sign_and_send: Signed packet sent (339 bytes)
+I (129347) [DEBUG]: sign_and_send: Signed packet sent (191 bytes)
+I (129347) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-144902
+I (132107) [DEBUG]: handle_packet: Received TCP packet, 145095 bytes from 1.48.0.1
+I (132557) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (133527) [DEBUG]: sign_and_send: Signed packet sent (145096 bytes)
+I (133527) [DEBUG]: handle_data: Block rows 0-144902 processed and WRITE sent
+I (141687) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (142137) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (142357) [DEBUG]: sign_and_send: Signed packet sent (182 bytes)
+I (142357) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX               177.90      28.46     2.16     0.28     189.70       2.70        191.46          2.70       2.20     140.90
+TASK Auth            442.13      70.74   100.00     0.50     189.65       2.70        193.82          2.70       3.86     350.17
+Allocation             0.02       0.00      N/A      N/A     189.65     146.71        189.65        146.71       3.86       0.01
+TLS TX                 2.64       0.42      N/A      N/A     193.24     146.71        193.24        146.71       3.86       2.09
+TLS TX                 1.40       0.23      N/A      N/A     193.05     146.71        193.50        146.71       3.86       1.11
+TLS RX               261.59      41.85    66.97    15.21     189.30     290.71        196.62        290.71       2.23     207.18
+Data Verify          448.32      71.73   100.00     0.00     189.25     290.71        193.45        290.71       3.86     355.07
+Data Copy              6.57       1.05      N/A      N/A     189.25     290.71        189.25        290.71       3.86       5.20
+Diffusion             32.80       5.25      N/A      N/A     189.25     290.71        189.25        290.71       3.86      25.98  Encrypt
+Chaotic              385.45      61.67   100.00     0.00     189.25     290.71        189.30        290.71       3.86     305.27  sub
+TLS TX               296.59      47.45    42.27    15.68     200.58     578.72        202.38        578.72       3.86     234.90
+TLS RX               116.13      18.58     3.01     0.39     189.53     146.71        191.30        146.71       2.23      91.97
+TLS TX                 2.57       0.41      N/A      N/A     192.94     146.71        192.94        146.71       3.86       2.04
+
+
+
+
+six workers - per
++-----------------+-----------------+-----------------+-----------------+
+| MAC             | IP              | Subnet          | Broadcast       |
++-----------------+-----------------+-----------------+-----------------+
+| 90E5B1CC22C8    | 1.48.0.7        | 255.255.0.0     | 1.48.255.255    |
++-----------------+-----------------+-----------------+-----------------+
+I (6264) [DEBUG]: mesh_task: crypto keys loaded (mac=90E5B1CC22C8)
+I (11904) [DEBUG]: handle_packet: Received UDP packet, 195 bytes from 1.48.0.1
+I (12354) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (12354) [DEBUG]: handle_discover: Authenticated DISCOVER from B81F3FD0CC30
+I (12354) wifi:<ba-add>idx:0 (ifx:0, b8:1f:3f:d0:cc:31), tid:0, ssn:0, winSize:64
+I (14764) [DEBUG]: itcp_connect: TLS connected 1.48.0.1:8888 (peer=B81F3FD0CC30)
+I (14994) [DEBUG]: sign_and_send: Signed packet sent (192 bytes)
+I (14994) [DEBUG]: send_alive: ALIVE sent successfully (session=7039BFD092B52DA6867EE204E6495258, task=-)
+I (14994) [DEBUG]: handle_discover: ALIVE sent to 1.48.0.1 (worker=90E5B1CC22C8)
+I (43854) [DEBUG]: handle_packet: Received TCP packet, 349 bytes from 1.48.0.1
+I (44304) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (44304) [DEBUG]: parse_task: PARAMS = [E,3FE7B85ACF2D53AD,3.990000009536743,958400,1,8,1.48.0.1,8888,B81F3FD0CC30,DCF6719C8816DC7F59862F3FF1F2E2FDFB244C78C1227B3B5CF6EEA69FBF867E]
+I (44534) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (44764) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (44764) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-159733
+I (47104) [DEBUG]: handle_packet: Received TCP packet, 159925 bytes from 1.48.0.1
+I (47554) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (48634) [DEBUG]: sign_and_send: Signed packet sent (159926 bytes)
+I (48634) [DEBUG]: handle_data: Block rows 0-159733 processed and WRITE sent
+I (58104) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (58554) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (58774) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (58774) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+DISCOVER Verify      439.92      70.39   100.00     0.87     148.66       2.70        152.83          2.70       2.63     348.41
+TLS Connect         2413.56     386.17    64.19     0.00     183.89       2.70        187.81          2.92       3.86    1911.54
+TLS TX                 1.41       0.23      N/A      N/A     192.80       2.70        193.25          2.70       3.86       1.12
+TLS RX               204.39      32.70     1.84     0.19     189.73       2.70        191.50          2.70       2.01     161.88
+TASK Auth            441.04      70.57   100.00     0.25     189.68       2.70        193.86          2.70       3.86     349.30
+Allocation             0.02       0.00      N/A      N/A     189.68     162.71        189.68        162.71       3.86       0.01
+TLS TX                 2.64       0.42      N/A      N/A     193.28     162.71        193.28        162.71       3.86       2.09
+TLS TX                 2.57       0.41      N/A      N/A     193.13     162.71        193.13        162.71       3.86       2.04
+TLS RX               379.37      60.70    51.68    11.04     189.34     322.71        196.62        322.71       2.15     300.46
+Data Verify          446.97      71.52   100.00     0.00     189.29     322.71        193.46        322.71       3.86     354.00
+Data Copy              7.13       1.14      N/A      N/A     189.29     322.71        189.29        322.71       3.86       5.64
+Diffusion             36.11       5.78      N/A      N/A     189.29     322.71        189.29        322.71       3.86      28.60  Encrypt
+Chaotic              463.12      74.10   100.00     0.00     189.29     322.71        189.34        322.71       3.86     366.79  per
+TLS TX               322.78      51.65    43.69    15.73     195.73     642.72        202.38        642.72       3.86     255.64
+TLS RX               119.49      19.12     3.02     0.00     189.57     162.71        191.34        162.71       2.15      94.63
+TLS TX                 2.56       0.41      N/A      N/A     192.96     162.71        192.96        162.71       3.86       2.03
+I (80104) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (80554) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (80554) [DEBUG]: parse_task: PARAMS = [E,3FBEC78AB3FDFEF8,3.990000009536743,928246,1,8,1.48.0.1,8888,B81F3FD0CC30,7F2B6498E7240CA1C3D06EA786EEEF472DEF4E72500CA8DF9A3FE1CBCA23D31B]
+I (80784) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (81014) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (81014) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-154707
+I (84384) [DEBUG]: handle_packet: Received TCP packet, 154900 bytes from 1.48.0.1
+I (84834) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (85904) [DEBUG]: sign_and_send: Signed packet sent (154900 bytes)
+I (85904) [DEBUG]: handle_data: Block rows 0-154707 processed and WRITE sent
+I (94354) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (94804) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (95024) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (95024) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX               103.11      16.50     3.50     0.52     189.73       2.70        191.50          2.70       2.15      81.66
+TASK Auth            442.01      70.72   100.00     0.46     189.68       2.70        193.86          2.70       3.86     350.07
+Allocation             0.02       0.00      N/A      N/A     189.68     154.71        189.68        154.71       3.86       0.01
+TLS TX                 2.62       0.42      N/A      N/A     193.28     154.71        193.28        154.71       3.86       2.08
+TLS TX                 1.32       0.21      N/A      N/A     193.09     154.71        193.54        154.71       3.86       1.05
+TLS RX               278.35      44.54    67.31    13.57     189.34     306.71        196.66        306.71       2.15     220.45
+Data Verify          448.23      71.72   100.00     0.00     189.29     306.71        193.51        306.71       3.86     355.00
+Data Copy              6.90       1.10      N/A      N/A     189.29     306.71        189.29        306.71       3.86       5.46
+Diffusion             34.93       5.59      N/A      N/A     189.29     306.71        189.29        306.71       3.86      27.66  Encrypt
+Chaotic              448.00      71.68   100.00     0.00     189.29     306.71        189.34        306.71       3.86     354.82  per
+TLS TX               332.34      53.17    42.64    13.73     194.13     610.72        202.38        610.72       3.86     263.21
+TLS RX                16.74       2.68      N/A      N/A     189.57     154.71        191.33        154.71       2.15      13.26
+TLS TX                 2.57       0.41      N/A      N/A     192.96     154.71        192.96        154.71       3.86       2.04
+I (116604) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (117054) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (117054) [DEBUG]: parse_task: PARAMS = [E,3FE3E76428724F4B,3.990000009536743,859560,1,8,1.48.0.1,8888,B81F3FD0CC30,5E2F1D9937969A503D160A3E40F25D845193B9E298D434933FBD3497611833D2]
+I (117284) [DEBUG]: sign_and_send: Signed packet sent (339 bytes)
+I (117514) [DEBUG]: sign_and_send: Signed packet sent (191 bytes)
+I (117514) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-143259
+I (122104) [DEBUG]: handle_packet: Received TCP packet, 143452 bytes from 1.48.0.1
+I (122554) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (123554) [DEBUG]: sign_and_send: Signed packet sent (143453 bytes)
+I (123554) [DEBUG]: handle_data: Block rows 0-143259 processed and WRITE sent
+I (130854) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (131294) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (131524) [DEBUG]: sign_and_send: Signed packet sent (182 bytes)
+I (131524) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX               251.34      40.22     1.63     0.20     189.73       2.70        191.50          2.70       2.15     199.07
+TASK Auth            441.30      70.61   100.00     0.30     189.68       2.70        193.86          2.70       3.86     349.51
+Allocation             0.02       0.00      N/A      N/A     189.68     142.71        189.68        142.71       3.86       0.01
+TLS TX                 2.60       0.42      N/A      N/A     193.28     142.71        193.28        142.71       3.86       2.06
+TLS TX                 2.55       0.41      N/A      N/A     193.13     142.71        193.13        142.71       3.86       2.02
+TLS RX               425.75      68.12    41.71     8.01     189.34     286.71        196.75        286.71       2.23     337.19
+Data Verify          447.93      71.67   100.00     0.00     189.29     286.71        193.48        286.71       3.86     354.76
+Data Copy              6.47       1.04      N/A      N/A     189.29     286.71        189.29        286.71       3.86       5.13
+Diffusion             32.17       5.15      N/A      N/A     189.29     286.71        189.29        286.71       3.86      25.48  Encrypt
+Chaotic              413.24      66.12   100.00     0.79     189.29     286.71        189.34        286.71       3.86     327.29  per
+TLS TX               305.54      48.89    43.02    13.31     195.73     570.72        202.38        570.72       3.86     241.98
+TLS RX               165.63      26.50     2.59     0.00     189.54     142.71        191.30        142.71       2.23     131.18
+TLS TX                 2.69       0.43      N/A      N/A     192.93     142.71        192.93        142.71       3.86       2.13
+
+
+
+five workers - per
++-----------------+-----------------+-----------------+-----------------+
+| MAC             | IP              | Subnet          | Broadcast       |
++-----------------+-----------------+-----------------+-----------------+
+| 90E5B1CC22C8    | 1.48.0.2        | 255.255.0.0     | 1.48.255.255    |
++-----------------+-----------------+-----------------+-----------------+
+I (6277) [DEBUG]: mesh_task: crypto keys loaded (mac=90E5B1CC22C8)
+I (20557) [DEBUG]: handle_packet: Received UDP packet, 195 bytes from 1.48.0.1
+I (20997) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (20997) [DEBUG]: handle_discover: Authenticated DISCOVER from B81F3FD0CC30
+I (21007) wifi:<ba-add>idx:0 (ifx:0, b8:1f:3f:d0:cc:31), tid:0, ssn:0, winSize:64
+I (23417) [DEBUG]: itcp_connect: TLS connected 1.48.0.1:8888 (peer=B81F3FD0CC30)
+I (23637) [DEBUG]: sign_and_send: Signed packet sent (192 bytes)
+I (23637) [DEBUG]: send_alive: ALIVE sent successfully (session=6B450908371C0E3B4E6A4E35E282C059, task=-)
+I (23647) [DEBUG]: handle_discover: ALIVE sent to 1.48.0.1 (worker=90E5B1CC22C8)
+I (52507) [DEBUG]: handle_packet: Received TCP packet, 349 bytes from 1.48.0.1
+I (52957) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (52957) [DEBUG]: parse_task: PARAMS = [E,3FEB3F118D223CBD,3.990000009536743,826529,1,8,1.48.0.1,8888,B81F3FD0CC30,E36F1CDA73D6FDA48261B94CB040FA9A85E070A1676B3EC9341640C33D75A656]
+I (53187) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (53417) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (53417) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-165305
+I (56197) [DEBUG]: handle_packet: Received TCP packet, 165497 bytes from 1.48.0.1
+I (56657) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (57757) [DEBUG]: sign_and_send: Signed packet sent (165498 bytes)
+I (57767) [DEBUG]: handle_data: Block rows 0-165305 processed and WRITE sent
+I (64757) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (65207) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (65427) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (65427) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+DISCOVER Verify      438.26      70.12     2.29   100.00     148.66       2.70        152.83          2.70       2.63     347.10
+TLS Connect         2413.61     386.18     1.13    63.64     183.90       2.70        187.82          2.92       3.89    1911.58
+TLS TX                 1.40       0.22      N/A      N/A     192.81       2.70        193.26          2.70       3.89       1.11
+TLS RX               203.37      32.54     1.65     0.39     189.75       2.70        191.52          2.70       2.01     161.07
+TASK Auth            439.30      70.29     0.74   100.00     189.71       2.70        193.87          2.70       3.89     347.93
+Allocation             0.02       0.00      N/A      N/A     189.71     166.71        189.71        166.71       3.89       0.01
+TLS TX                 2.15       0.34      N/A      N/A     193.32     166.71        193.32        166.71       3.89       1.70
+TLS TX                 2.09       0.33      N/A      N/A     193.17     166.71        193.17        166.71       3.89       1.65
+TLS RX               302.50      48.40    66.09    14.04     189.36     330.71        196.78        330.71       2.15     239.58
+Data Verify          445.74      71.32     0.00   100.00     189.30     330.71        193.46        330.71       3.89     353.03
+Data Copy              7.49       1.20      N/A      N/A     189.30     330.71        189.30        330.71       3.89       5.93
+Diffusion             37.30       5.97      N/A      N/A     189.30     330.71        189.30        330.71       3.89      29.55  Encrypt
+Chaotic              479.83      76.77     0.23   100.00     189.31     330.71        189.36        330.71       3.89     380.02  per
+TLS TX               337.53      54.01    13.23    44.94     197.40     658.72        202.42        658.72       3.89     267.32
+TLS RX               165.00      26.40     2.05     0.36     189.59     166.71        191.36        166.71       2.15     130.68
+TLS TX                 2.11       0.34      N/A      N/A     193.00     166.71        193.00        166.71       3.89       1.67
+I (94007) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (94457) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (94457) [DEBUG]: parse_task: PARAMS = [E,3FECC5879B9997EB,3.990000009536743,905410,1,8,1.48.0.1,8888,B81F3FD0CC30,EB6DECA848AC55928C8642379AB2D5039B67A067FDF9F00AC27B43F95CBA597A]
+I (94687) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (94917) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (94917) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-181081
+I (99257) [DEBUG]: handle_packet: Received TCP packet, 181274 bytes from 1.48.0.1
+I (99717) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (100857) [DEBUG]: sign_and_send: Signed packet sent (181274 bytes)
+I (100857) [DEBUG]: handle_data: Block rows 0-181081 processed and WRITE sent
+I (106757) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (107207) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (107427) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (107427) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX               230.78      36.92     1.45     0.40     189.75       2.70        191.52          2.70       2.15     182.77
+TASK Auth            438.70      70.19     0.57   100.00     189.71       2.70        193.87          2.70       3.89     347.45
+Allocation             0.02       0.00      N/A      N/A     189.71     182.71        189.71        182.71       3.89       0.01
+TLS TX                 2.18       0.35      N/A      N/A     193.32     182.71        193.32        182.71       3.89       1.72
+TLS TX                 1.38       0.22      N/A      N/A     193.12     182.71        193.57        182.71       3.89       1.09
+TLS RX               358.39      57.34    61.08    13.72     189.36     362.71        196.68        362.71       2.23     283.85
+Data Verify          445.34      71.25     0.00   100.00     189.30     362.71        193.48        362.71       3.89     352.71
+Data Copy              8.23       1.32      N/A      N/A     189.30     362.71        189.30        362.71       3.89       6.52
+Diffusion             40.99       6.56      N/A      N/A     189.31     362.71        189.31        362.71       3.89      32.46  Encrypt
+Chaotic              528.25      84.52     0.00   100.00     189.31     362.71        189.36        362.71       3.89     418.37  per
+TLS TX               320.89      51.34    16.32    53.28     195.77     722.72        202.43        722.72       3.89     254.15
+TLS RX               181.31      29.01     1.82     0.46     189.59     182.71        191.36        182.71       2.23     143.60
+TLS TX                 2.09       0.34      N/A      N/A     193.00     182.71        193.00        182.71       3.89       1.66
+I (152257) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (152707) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (152707) [DEBUG]: parse_task: PARAMS = [E,3FE55C19F7DE3451,3.990000009536743,967444,1,8,1.48.0.1,8888,B81F3FD0CC30,B1B9D22E4C2BA43C16B5ADFE4FDB755CAE6747E6642AB9D187FCF06D5FA04BE7]
+I (152937) [DEBUG]: sign_and_send: Signed packet sent (339 bytes)
+I (153167) [DEBUG]: sign_and_send: Signed packet sent (191 bytes)
+I (153167) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-193488
+I (155257) [DEBUG]: handle_packet: Received TCP packet, 193681 bytes from 1.48.0.1
+I (155717) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (157017) [DEBUG]: sign_and_send: Signed packet sent (193682 bytes)
+I (157017) [DEBUG]: handle_data: Block rows 0-193488 processed and WRITE sent
+I (164507) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (164957) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (165177) [DEBUG]: sign_and_send: Signed packet sent (182 bytes)
+I (165177) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX               116.84      18.69     2.89     0.63     189.71       2.70        191.49          2.70       2.23      92.54
+TASK Auth            438.48      70.16     0.66   100.00     189.67       2.70        193.85          2.70       3.89     347.28
+Allocation             0.02       0.00      N/A      N/A     189.67     194.71        189.67        194.71       3.89       0.01
+TLS TX                 2.15       0.34      N/A      N/A     193.28     194.71        193.28        194.71       3.89       1.71
+TLS TX                 1.31       0.21      N/A      N/A     193.14     194.71        193.59        194.71       3.89       1.04
+TLS RX               546.92      87.51    43.17     9.29     189.32     386.71        195.29        386.71       2.23     433.16
+Data Verify          445.51      71.28     0.00   100.00     189.27     386.71        193.46        386.71       3.89     352.85
+Data Copy              9.02       1.44      N/A      N/A     189.32     386.71        189.32        386.71       3.89       7.14
+Diffusion             43.86       7.02      N/A      N/A     189.27     386.71        189.32        386.71       3.89      34.74  Encrypt
+Chaotic              566.35      90.62     0.00   100.00     189.27     386.71        189.32        386.71       3.89     448.55  per
+TLS TX               437.97      70.07    13.51    42.53     200.61     770.72        203.18        770.72       3.89     346.87
+TLS RX                75.35      12.06      N/A      N/A     189.55     194.71        191.32        194.71       2.23      59.68
+TLS TX                 2.12       0.34      N/A      N/A     193.20     194.71        193.20        194.71       3.89       1.68
+
+
+
+
+four workers - per
++-----------------+-----------------+-----------------+-----------------+
+| MAC             | IP              | Subnet          | Broadcast       |
++-----------------+-----------------+-----------------+-----------------+
+| 90E5B1CC22C8    | 1.48.0.5        | 255.255.0.0     | 1.48.255.255    |
++-----------------+-----------------+-----------------+-----------------+
+I (6277) [DEBUG]: mesh_task: crypto keys loaded (mac=90E5B1CC22C8)
+I (16807) [DEBUG]: handle_packet: Received UDP packet, 195 bytes from 1.48.0.1
+I (17247) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (17257) [DEBUG]: handle_discover: Authenticated DISCOVER from B81F3FD0CC30
+I (17257) wifi:<ba-add>idx:0 (ifx:0, b8:1f:3f:d0:cc:31), tid:0, ssn:0, winSize:64
+I (19677) [DEBUG]: itcp_connect: TLS connected 1.48.0.1:8888 (peer=B81F3FD0CC30)
+I (19897) [DEBUG]: sign_and_send: Signed packet sent (192 bytes)
+I (19897) [DEBUG]: send_alive: ALIVE sent successfully (session=4AEA96757C7F8B6585A1FF7A4BF55F8F, task=-)
+I (19907) [DEBUG]: handle_discover: ALIVE sent to 1.48.0.1 (worker=90E5B1CC22C8)
+I (49257) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (49707) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (49707) [DEBUG]: parse_task: PARAMS = [E,3FE4F2E2B2B83E13,3.990000009536743,1027600,1,8,1.48.0.1,8888,B81F3FD0CC30,AE588477BC022A3E2B89FC4825A3070FCED51467F9A4C5F6F40E0821BE3937D9]
+I (49937) [DEBUG]: sign_and_send: Signed packet sent (339 bytes)
+I (50167) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (50167) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-256899
+I (53117) [DEBUG]: handle_packet: Received TCP packet, 257091 bytes from 1.48.0.1
+I (53577) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (55407) [DEBUG]: sign_and_send: Signed packet sent (257092 bytes)
+I (55407) [DEBUG]: handle_data: Block rows 0-256899 processed and WRITE sent
+I (60507) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (60957) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (61177) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (61177) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+DISCOVER Verify      439.26      70.28   100.00     0.05     148.66       2.70        152.82          2.70       2.63     347.90
+TLS Connect         2419.66     387.15    64.44     0.08     183.88       2.70        187.80          2.92       3.89    1916.37
+TLS TX                 1.42       0.23      N/A      N/A     192.79       2.70        193.23          2.70       3.89       1.13
+TLS RX               197.29      31.57     1.92     0.21     189.72       2.70        191.49          2.70       2.02     156.25
+TASK Auth            442.37      70.78   100.00     0.55     189.68       2.70        193.88          2.70       3.89     350.35
+Allocation             0.02       0.00      N/A      N/A     189.68     254.71        189.68        254.71       3.89       0.01
+TLS TX                 2.64       0.42      N/A      N/A     193.27     254.71        193.27        254.71       3.89       2.09
+TLS TX                 2.58       0.41      N/A      N/A     193.12     254.71        193.12        254.71       3.89       2.04
+TLS RX               464.36      74.30    66.55    13.49     189.33     506.71        196.64        506.71       2.20     367.78
+Data Verify          451.95      72.31   100.00     0.45     189.28     506.71        193.53        506.71       3.89     357.94
+Data Copy             11.73       1.88      N/A      N/A     189.28     506.71        189.28        506.71       3.89       9.29
+Diffusion             58.39       9.34      N/A      N/A     189.28     506.71        189.28        506.71       3.89      46.25  Encrypt
+Chaotic              764.02     122.24   100.00     0.53     189.28     506.71        189.33        506.71       3.89     605.10  per
+TLS TX               743.68     118.99    29.84    10.52     194.12    1010.72        202.37       1010.72       3.89     588.99
+TLS RX               183.25      29.32     2.03     0.25     189.56     254.71        191.32        254.71       2.20     145.14
+TLS TX                 2.57       0.41      N/A      N/A     192.95     254.71        192.95        254.71       3.89       2.03
+I (87007) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (87457) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (87457) [DEBUG]: parse_task: PARAMS = [E,3FCC2823D1E6AF7C,3.990000009536743,937635,1,8,1.48.0.1,8888,B81F3FD0CC30,B9FBE5C94F7D9F7AA0C35179D8F245886F6C533FD95DE29C755A5EDFAC4A5575]
+I (87687) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (87917) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (87917) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-234408
+I (92257) [DEBUG]: handle_packet: Received TCP packet, 234601 bytes from 1.48.0.1
+I (92707) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (94237) [DEBUG]: sign_and_send: Signed packet sent (234601 bytes)
+I (94237) [DEBUG]: handle_data: Block rows 0-234408 processed and WRITE sent
+I (99257) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (99707) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (99927) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (99927) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX                59.64       9.54      N/A      N/A     189.72       2.70        191.49          2.70       2.20      47.24
+TASK Auth            441.13      70.58   100.00     0.27     189.72       2.70        193.92          2.70       3.89     349.37
+Allocation             0.02       0.00      N/A      N/A     189.68     234.71        189.68        234.71       3.89       0.01
+TLS TX                 2.59       0.41      N/A      N/A     193.27     234.71        193.27        234.71       3.89       2.05
+TLS TX                 1.32       0.21      N/A      N/A     193.08     234.71        193.53        234.71       3.89       1.05
+TLS RX               695.41     111.27    41.38     8.23     189.33     466.71        196.64        466.71       2.20     550.77
+Data Verify          449.17      71.87   100.00     0.00     189.28     466.71        193.47        466.71       3.89     355.74
+Data Copy             10.69       1.71      N/A      N/A     189.28     466.71        189.28        466.71       3.89       8.47
+Diffusion             53.30       8.53      N/A      N/A     189.28     466.71        189.28        466.71       3.89      42.21  Encrypt
+Chaotic              694.07     111.05   100.00     0.59     189.28     466.71        189.33        466.71       3.89     549.70  per
+TLS TX               508.17      81.31    41.10    14.22     195.72     930.72        202.38        930.72       3.89     402.47
+TLS RX                20.97       3.36      N/A      N/A     189.56     234.71        191.33        234.71       2.20      16.61
+TLS TX                 2.58       0.41      N/A      N/A     192.95     234.71        192.95        234.71       3.89       2.04
+I (132007) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (132457) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (132457) [DEBUG]: parse_task: PARAMS = [E,3FE649E088FCA70B,3.990000009536743,997257,1,8,1.48.0.1,8888,B81F3FD0CC30,277C7E4543753CF50D27557909ED2FF80658A2D318DDCB33E88AF6FB55F5DF0D]
+I (132687) [DEBUG]: sign_and_send: Signed packet sent (339 bytes)
+I (132917) [DEBUG]: sign_and_send: Signed packet sent (191 bytes)
+I (132917) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-249314
+I (137067) [DEBUG]: handle_packet: Received TCP packet, 249507 bytes from 1.48.0.1
+I (137527) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (139107) [DEBUG]: sign_and_send: Signed packet sent (249508 bytes)
+I (139107) [DEBUG]: handle_data: Block rows 0-249314 processed and WRITE sent
+I (144507) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (144957) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (145177) [DEBUG]: sign_and_send: Signed packet sent (182 bytes)
+I (145177) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX                 2.63       0.42      N/A      N/A     189.69       2.70        191.46          2.70       2.20       2.08
+TASK Auth            440.38      70.46   100.00     0.09     189.64       2.70        193.87          2.70       3.89     348.78
+Allocation             0.02       0.00      N/A      N/A     189.64     246.71        189.64        246.71       3.89       0.01
+TLS TX                 2.60       0.42      N/A      N/A     193.24     246.71        193.24        246.71       3.89       2.06
+TLS TX                 1.32       0.21      N/A      N/A     193.05     246.71        193.50        246.71       3.89       1.05
+TLS RX               445.37      71.26    67.56    14.63     189.30     490.71        196.61        490.71       2.20     352.73
+Data Verify          451.38      72.22   100.00     0.31     189.25     490.71        193.45        490.71       3.89     357.49
+Data Copy             11.60       1.86      N/A      N/A     189.25     490.71        189.25        490.71       3.89       9.18
+Diffusion             56.70       9.07      N/A      N/A     189.25     490.71        189.25        490.71       3.89      44.91  Encrypt
+Chaotic              740.09     118.41   100.00     0.01     189.25     490.71        189.30        490.71       3.89     586.15  per
+TLS TX               518.35      82.94    42.60    16.09     195.69     978.72        202.34        978.72       3.89     410.54
+TLS RX               216.01      34.56     1.77     0.21     189.53     246.71        191.29        246.71       2.20     171.08
+TLS TX                 2.63       0.42      N/A      N/A     192.92     246.71        192.92        246.71       3.89       2.08
+
+
+
+three workers -per
++-----------------+-----------------+-----------------+-----------------+
+| MAC             | IP              | Subnet          | Broadcast       |
++-----------------+-----------------+-----------------+-----------------+
+| 90E5B1CC22C8    | 1.48.0.4        | 255.255.0.0     | 1.48.255.255    |
++-----------------+-----------------+-----------------+-----------------+
+I (6287) [DEBUG]: mesh_task: crypto keys loaded (mac=90E5B1CC22C8)
+I (46917) [DEBUG]: handle_packet: Received UDP packet, 195 bytes from 1.48.0.1
+I (47367) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (47367) [DEBUG]: handle_discover: Authenticated DISCOVER from B81F3FD0CC30
+I (47367) wifi:<ba-add>idx:0 (ifx:0, b8:1f:3f:d0:cc:31), tid:0, ssn:0, winSize:64
+I (49777) [DEBUG]: itcp_connect: TLS connected 1.48.0.1:8888 (peer=B81F3FD0CC30)
+I (50007) [DEBUG]: sign_and_send: Signed packet sent (192 bytes)
+I (50007) [DEBUG]: send_alive: ALIVE sent successfully (session=679963D8DB75F297013CB6AC2CAD3D3B, task=-)
+I (50007) [DEBUG]: handle_discover: ALIVE sent to 1.48.0.1 (worker=90E5B1CC22C8)
+I (79367) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (79817) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (79817) [DEBUG]: parse_task: PARAMS = [E,3FEB69175F4F8013,3.990000009536743,1033162,1,8,1.48.0.1,8888,B81F3FD0CC30,EB294F9F2A779A7FFDE424BC623682B798FFE59C41468F689FD3C093504514DD]
+I (80047) [DEBUG]: sign_and_send: Signed packet sent (339 bytes)
+I (80277) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (80277) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-344387
+I (85117) [DEBUG]: handle_packet: Received TCP packet, 344579 bytes from 1.48.0.1
+I (85577) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (88407) [DEBUG]: sign_and_send: Signed packet sent (344580 bytes)
+I (88407) [DEBUG]: handle_data: Block rows 0-344387 processed and WRITE sent
+I (90117) [DEBUG]: handle_packet: Received TCP packet, 188 bytes from 1.48.0.1
+I (90567) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (90787) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (90787) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+DISCOVER Verify      439.91      70.39   100.00     0.82     148.69       2.70        152.87          2.70       2.64     348.41
+TLS Connect         2413.46     386.15    64.20     0.00     183.91       2.70        187.82          2.92       3.93    1911.46
+TLS TX                 1.42       0.23      N/A      N/A     192.82       2.70        193.27          2.70       3.93       1.12
+TLS RX               191.53      30.64     1.98     0.22     189.75       2.70        191.52          2.70       2.02     151.69
+TASK Auth            441.88      70.70   100.00     0.43     189.71       2.70        193.89          2.70       3.93     349.97
+Allocation             0.02       0.00      N/A      N/A     189.71     346.71        189.71        346.71       3.93       0.01
+TLS TX                 2.47       0.40      N/A      N/A     193.31     346.71        193.55        346.71       3.93       1.95
+TLS TX                 2.42       0.39      N/A      N/A     193.16     346.71        193.16        346.71       3.93       1.92
+TLS RX               810.91     129.75    52.42    10.11     189.36     690.71        196.80        690.71       2.22     642.24
+Data Verify          454.51      72.72   100.00     0.99     189.31     690.71        193.49        690.71       3.93     359.98
+Data Copy             15.76       2.52      N/A      N/A     189.31     690.71        189.31        690.71       3.93      12.48
+Diffusion             78.64      12.58      N/A      N/A     189.31     690.71        189.31        690.71       3.93      62.28  Encrypt
+Chaotic             1034.09     165.45   100.00     0.00     189.31     690.71        189.36        690.71       3.93     819.00  per
+TLS TX              1432.30     229.17    20.96     7.77     195.76    1378.72        202.41       1378.72       3.93    1134.38
+TLS RX               189.38      30.30     1.95     0.64     189.59     346.71        191.36        346.71       2.22     149.99
+TLS TX                 2.57       0.41      N/A      N/A     193.00     346.71        193.00        346.71       3.93       2.03
+I (131617) [DEBUG]: handle_packet: Received TCP packet, 351 bytes from 1.48.0.1
+I (132067) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (132067) [DEBUG]: parse_task: PARAMS = [E,3FE126B8A0F1EC85,3.990000009536743,1027074,1,8,1.48.0.1,8888,B81F3FD0CC30,C3164E8D00BD9658BB00011EE0DF3BE7CED85D6ECC9B146EC5BB8A618885E6B9]
+I (132297) [DEBUG]: sign_and_send: Signed packet sent (339 bytes)
+I (132527) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (132527) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-342357
+I (137157) [DEBUG]: handle_packet: Received TCP packet, 342550 bytes from 1.48.0.1
+I (137617) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (140497) [DEBUG]: sign_and_send: Signed packet sent (342550 bytes)
+I (140497) [DEBUG]: handle_data: Block rows 0-342357 processed and WRITE sent
+I (142367) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (142817) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (143037) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (143037) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX               217.41      34.79     1.85     0.22     189.72       2.70        191.49          2.70       2.22     172.19
+TASK Auth            441.32      70.61   100.00     0.30     189.68       2.70        193.87          2.70       3.93     349.52
+Allocation             0.02       0.00      N/A      N/A     189.68     338.71        189.68        338.71       3.93       0.01
+TLS TX                 2.64       0.42      N/A      N/A     193.28     338.71        193.28        338.71       3.93       2.09
+TLS TX                 1.40       0.22      N/A      N/A     193.09     338.71        193.54        338.71       3.93       1.11
+TLS RX               620.97      99.36    67.02    14.85     189.33     674.71        197.05        674.71       2.22     491.81
+Data Verify          456.01      72.96   100.00     0.00     189.28     674.71        193.48        674.71       3.93     361.16
+Data Copy             15.68       2.51      N/A      N/A     189.28     674.71        189.28        674.71       3.93      12.41
+Diffusion             78.04      12.49      N/A      N/A     189.28     674.71        189.28        674.71       3.93      61.81  Encrypt
+Chaotic             1027.88     164.46   100.00     0.00     189.28     674.71        189.33        674.71       3.93     814.08  per
+TLS TX              1486.78     237.89    20.12     7.82     194.13    1346.72        202.40       1346.72       3.93    1177.53
+TLS RX               216.68      34.67     2.03     0.04     189.56     338.71        191.32        338.71       2.22     171.61
+TLS TX                 2.56       0.41      N/A      N/A     192.96     338.71        192.96        338.71       3.93       2.03
+I (169867) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (170317) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (170317) [DEBUG]: parse_task: PARAMS = [E,3F98E9683C69AAA0,3.990000009536743,944945,1,8,1.48.0.1,8888,B81F3FD0CC30,66FB463397E246ACC43EEAD2D54FFE35C00BA8EC7C9075FBD99EEAF9780CA3E5]
+I (170547) [DEBUG]: sign_and_send: Signed packet sent (339 bytes)
+I (170777) [DEBUG]: sign_and_send: Signed packet sent (191 bytes)
+I (170777) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-314981
+I (172937) [DEBUG]: handle_packet: Received TCP packet, 315174 bytes from 1.48.0.1
+I (173397) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (176267) [DEBUG]: sign_and_send: Signed packet sent (315175 bytes)
+I (176267) [DEBUG]: handle_data: Block rows 0-314981 processed and WRITE sent
+I (178617) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (179067) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (179287) [DEBUG]: sign_and_send: Signed packet sent (182 bytes)
+I (179287) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX                68.47      10.96      N/A      N/A     189.72       2.70        191.49          2.70       2.22      54.23
+TASK Auth            442.40      70.79   100.00     0.56     189.68       2.70        193.87          2.70       3.93     350.38
+Allocation             0.02       0.00      N/A      N/A     189.68     314.71        189.68        314.71       3.93       0.01
+TLS TX                 2.62       0.42      N/A      N/A     193.28     314.71        193.28        314.71       3.93       2.08
+TLS TX                 1.37       0.22      N/A      N/A     193.09     314.71        193.54        314.71       3.93       1.09
+TLS RX               570.95      91.35    66.77    14.74     189.33     626.71        196.64        626.71       2.22     452.20
+Data Verify          454.62      72.74   100.00     0.00     189.28     626.71        193.50        626.71       3.93     360.06
+Data Copy             14.56       2.33      N/A      N/A     189.28     626.71        189.28        626.71       3.93      11.53
+Diffusion             71.62      11.46      N/A      N/A     189.28     626.71        189.28        626.71       3.93      56.72  Encrypt
+Chaotic              944.22     151.08   100.00     0.00     189.28     626.71        191.09        626.71       3.93     747.82  per
+TLS TX              1572.40     251.58    17.37     6.58     195.73    1250.72        202.40       1250.72       3.93    1245.34
+TLS RX               114.08      18.25     3.20     0.33     189.56     314.71        191.32        314.71       2.22      90.35
+TLS TX                 2.57       0.41      N/A      N/A     192.96     314.71        192.96        314.71       3.93       2.04
+
+
+
+two workers - per
++-----------------+-----------------+-----------------+-----------------+
+| MAC             | IP              | Subnet          | Broadcast       |
++-----------------+-----------------+-----------------+-----------------+
+| 90E5B1CC22C8    | 1.48.0.3        | 255.255.0.0     | 1.48.255.255    |
++-----------------+-----------------+-----------------+-----------------+
+I (6254) [DEBUG]: mesh_task: crypto keys loaded (mac=90E5B1CC22C8)
+I (24784) [DEBUG]: handle_packet: Received UDP packet, 195 bytes from 1.48.0.1
+I (25224) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (25234) [DEBUG]: handle_discover: Authenticated DISCOVER from B81F3FD0CC30
+I (25234) wifi:<ba-add>idx:0 (ifx:0, b8:1f:3f:d0:cc:31), tid:0, ssn:0, winSize:64
+I (27644) [DEBUG]: itcp_connect: TLS connected 1.48.0.1:8888 (peer=B81F3FD0CC30)
+I (27864) [DEBUG]: sign_and_send: Signed packet sent (192 bytes)
+I (27864) [DEBUG]: send_alive: ALIVE sent successfully (session=31E08CB061B37386B8D2A668D84950A0, task=-)
+I (27864) [DEBUG]: handle_discover: ALIVE sent to 1.48.0.1 (worker=90E5B1CC22C8)
+I (57234) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (57684) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (57684) [DEBUG]: parse_task: PARAMS = [E,3FD61E7B4A3CD9D2,3.990000009536743,1014898,1,8,1.48.0.1,8888,B81F3FD0CC30,CAA0A243629C570CF5C02C855132CD024594BC0647E8B8ADCEE3D5E6D9991789]
+I (57914) [DEBUG]: sign_and_send: Signed packet sent (339 bytes)
+I (58144) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (58144) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-507448
+I (61054) [DEBUG]: handle_packet: Received TCP packet, 507640 bytes from 1.48.0.1
+I (61524) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (64364) [DEBUG]: sign_and_send: Signed packet sent (507641 bytes)
+I (64364) [DEBUG]: handle_data: Block rows 0-507448 processed and WRITE sent
+I (65234) [DEBUG]: handle_packet: Received TCP packet, 188 bytes from 1.48.0.1
+I (65684) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (65904) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (65904) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+DISCOVER Verify      439.33      70.29   100.00     0.07     148.66       2.70        152.82          2.70       2.63     347.95
+TLS Connect         2407.96     385.27    64.42     0.00     183.88       2.70        187.79          2.92       3.89    1907.10
+TLS TX                 1.41       0.23      N/A      N/A     192.79       2.70        193.23          2.70       3.89       1.12
+TLS RX               199.31      31.89     1.92     0.15     189.72       2.70        191.49          2.70       2.02     157.85
+TASK Auth            442.09      70.73   100.00     0.47     189.68       2.70        193.83          2.70       3.89     350.13
+Allocation             0.02       0.00      N/A      N/A     189.68     498.71        189.68        498.71       3.89       0.01
+TLS TX                 2.64       0.42      N/A      N/A     193.28     498.71        193.28        498.71       3.89       2.09
+TLS TX                 2.56       0.41      N/A      N/A     193.14     498.71        193.14        498.71       3.89       2.02
+TLS RX               928.12     148.50    66.22    14.04     189.33     994.71        196.64        994.71       2.22     735.08
+Data Verify          462.17      73.95   100.00     0.49     189.28     994.71        193.48        994.71       3.89     366.04
+Data Copy             22.89       3.66      N/A      N/A     189.28     994.71        189.28        994.71       3.89      18.13
+Diffusion            116.52      18.64   100.00     5.60     189.28     994.71        189.33        994.71       3.89      92.29  Encrypt
+Chaotic             1536.96     245.91   100.00     0.46     189.28     994.71        189.55        994.71       3.89    1217.27  per
+TLS TX               877.75     140.44    54.87    18.16     195.73    1986.72        204.29       1986.72       3.89     695.18
+TLS RX                 7.38       1.18      N/A      N/A     189.56     498.71        191.32        498.71       2.22       5.85
+TLS TX                 2.56       0.41      N/A      N/A     192.96     498.71        192.96        498.71       3.89       2.03
+I (89984) [DEBUG]: handle_packet: Received TCP packet, 349 bytes from 1.48.0.1
+I (90434) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (90434) [DEBUG]: parse_task: PARAMS = [E,3FE9D3E6E7345E9F,3.990000009536743,885613,1,8,1.48.0.1,8888,B81F3FD0CC30,CCD63C7221AA20F7FF2C93C7E7F7B7977F62A14AD1920CE4E4D4FE2293867978]
+I (90664) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (90894) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (90894) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-442806
+I (95744) [DEBUG]: handle_packet: Received TCP packet, 442999 bytes from 1.48.0.1
+I (96214) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (98794) [DEBUG]: sign_and_send: Signed packet sent (442999 bytes)
+I (98804) [DEBUG]: handle_data: Block rows 0-442806 processed and WRITE sent
+I (100234) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (100684) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (100904) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (100904) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX               181.64      29.06     2.40     0.64     189.72       2.70        191.49          2.70       2.22     143.86
+TASK Auth            440.09      70.41   100.00     0.02     189.68       2.70        193.83          2.70       3.89     348.55
+Allocation             0.02       0.00      N/A      N/A     189.68     442.71        189.68        442.71       3.89       0.01
+TLS TX                 2.62       0.42      N/A      N/A     193.28     442.71        193.28        442.71       3.89       2.07
+TLS TX                 1.39       0.22      N/A      N/A     193.08     442.71        193.53        442.71       3.89       1.10
+TLS RX               811.54     129.85    66.27    14.51     189.33     882.71        196.61        882.71       2.22     642.74
+Data Verify          459.38      73.50   100.00     0.00     189.28     882.71        193.45        882.71       3.89     363.83
+Data Copy             20.11       3.22      N/A      N/A     189.28     882.71        189.28        882.71       3.89      15.92
+Diffusion            100.70      16.11   100.00     0.70     189.28     882.71        189.28        882.71       3.89      79.75  Encrypt
+Chaotic             1335.47     213.68   100.00     0.00     189.28     882.71        189.33        882.71       3.89    1057.69  per
+TLS TX               842.39     134.78    48.89    17.08     195.73    1762.72        202.39       1762.72       3.89     667.17
+TLS RX               191.88      30.70     1.90     0.21     189.56     442.71        191.32        442.71       2.22     151.97
+TLS TX                 2.56       0.41      N/A      N/A     192.96     442.71        192.96        442.71       3.89       2.03
+I (123734) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (124184) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (124184) [DEBUG]: parse_task: PARAMS = [E,3FD7EA1329AF1342,3.990000009536743,930163,1,8,1.48.0.1,8888,B81F3FD0CC30,E2D1B9A8F0B43B347E79E9FAA0E43CB5AAC3DBC5999C512421000C2E2B568E0C]
+I (124414) [DEBUG]: sign_and_send: Signed packet sent (339 bytes)
+I (124644) [DEBUG]: sign_and_send: Signed packet sent (191 bytes)
+I (124644) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-465081
+I (127534) [DEBUG]: handle_packet: Received TCP packet, 465274 bytes from 1.48.0.1
+I (128004) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (130614) [DEBUG]: sign_and_send: Signed packet sent (465275 bytes)
+I (130614) [DEBUG]: handle_data: Block rows 0-465081 processed and WRITE sent
+I (131984) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (132434) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (132654) [DEBUG]: sign_and_send: Signed packet sent (182 bytes)
+I (132654) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX               139.98      22.40     2.54     0.34     189.72       2.70        191.49          2.70       2.22     110.86
+TASK Auth            442.94      70.87   100.00     0.66     189.68       2.70        193.84          2.70       3.89     350.81
+Allocation             0.02       0.00      N/A      N/A     189.68     458.71        189.68        458.71       3.89       0.01
+TLS TX                 2.64       0.42      N/A      N/A     193.25     458.71        193.25        458.71       3.89       2.09
+TLS TX                 1.40       0.22      N/A      N/A     193.11     458.71        193.55        458.71       3.89       1.11
+TLS RX               847.56     135.61    66.83    13.64     189.30     914.71        198.00        914.71       2.23     671.27
+Data Verify          460.21      73.63   100.00     0.05     189.25     914.71        193.43        914.71       3.89     364.49
+Data Copy             20.97       3.36      N/A      N/A     189.25     914.71        189.25        914.71       3.89      16.61
+Diffusion            105.81      16.93   100.00     0.00     189.25     914.71        189.25        914.71       3.89      83.80  Encrypt
+Chaotic             1404.34     224.69   100.00     0.00     189.25     914.71        189.30        914.71       3.89    1112.24  per
+TLS TX               792.62     126.82    55.07    17.84     198.95    1826.72        202.37       1826.72       3.89     627.75
+TLS RX               201.44      32.23     1.83     0.21     189.53     458.71        191.29        458.71       2.23     159.54
+TLS TX                 2.57       0.41      N/A      N/A     192.93     458.71        192.93        458.71       3.89       2.03
+
+
+
+one worker - per
++-----------------+-----------------+-----------------+-----------------+
+| MAC             | IP              | Subnet          | Broadcast       |
++-----------------+-----------------+-----------------+-----------------+
+| 90E5B1CC22C8    | 1.48.0.2        | 255.255.0.0     | 1.48.255.255    |
++-----------------+-----------------+-----------------+-----------------+
+I (6267) [DEBUG]: mesh_task: crypto keys loaded (mac=90E5B1CC22C8)
+I (32957) [DEBUG]: handle_packet: Received UDP packet, 195 bytes from 1.48.0.1
+I (33397) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (33407) [DEBUG]: handle_discover: Authenticated DISCOVER from B81F3FD0CC30
+I (33407) wifi:<ba-add>idx:0 (ifx:0, b8:1f:3f:d0:cc:31), tid:0, ssn:0, winSize:64
+I (35837) [DEBUG]: itcp_connect: TLS connected 1.48.0.1:8888 (peer=B81F3FD0CC30)
+I (36057) [DEBUG]: sign_and_send: Signed packet sent (192 bytes)
+I (36057) [DEBUG]: send_alive: ALIVE sent successfully (session=9A215752010F4B9EEEA7F952D708E6ED, task=-)
+I (36067) [DEBUG]: handle_discover: ALIVE sent to 1.48.0.1 (worker=90E5B1CC22C8)
+I (64907) [DEBUG]: handle_packet: Received TCP packet, 349 bytes from 1.48.0.1
+I (65357) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (65357) [DEBUG]: parse_task: PARAMS = [E,3FC7CBBFA5C5F6A4,3.990000009536743,953153,1,8,1.48.0.1,8888,B81F3FD0CC30,E0D1C7362AC7FC77692499611E881FFEF725704BE9C56568FF26746B7C68FAA0]
+I (65587) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (65817) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (65817) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-953152
+I (69027) [DEBUG]: handle_packet: Received TCP packet, 953344 bytes from 1.48.0.1
+I (69507) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (74777) [DEBUG]: sign_and_send: Signed packet sent (953345 bytes)
+I (74777) [DEBUG]: handle_data: Block rows 0-953152 processed and WRITE sent
+I (76157) [DEBUG]: handle_packet: Received TCP packet, 188 bytes from 1.48.0.1
+I (76607) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (76827) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (76827) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+DISCOVER Verify      439.34      70.30   100.00     0.07     148.66       2.70        152.84          2.70       2.61     347.96
+TLS Connect         2430.47     388.88    64.55     0.13     183.88       2.70        187.27          2.92       3.86    1924.93
+TLS TX                 1.41       0.23      N/A      N/A     192.78       2.70        193.23          2.70       3.86       1.12
+TLS RX               206.24      33.00     1.84     0.21     189.72       2.70        191.48          2.70       2.02     163.34
+TASK Auth            442.27      70.76   100.00     0.53     189.67       2.70        193.86          2.70       3.86     350.28
+Allocation             0.02       0.00      N/A      N/A     189.67     946.71        189.67        946.71       3.86       0.01
+TLS TX                 2.63       0.42      N/A      N/A     193.27     946.71        193.27        946.71       3.86       2.09
+TLS TX                 2.53       0.40      N/A      N/A     193.13     946.71        193.13        946.71       3.86       2.00
+TLS RX              1732.28     277.17    66.73    15.05     189.32    1890.71        196.64       1890.71       2.23    1371.97
+Data Verify          478.14      76.50   100.00     0.00     189.28    1890.71        193.47       1890.71       3.86     378.68
+Data Copy             44.08       7.05      N/A      N/A     189.28    1890.71        189.28       1890.71       3.86      34.91
+Diffusion            218.19      34.91   100.00     3.75     189.28    1890.71        189.28       1890.71       3.86     172.81  Encrypt
+Chaotic             2929.68     468.75   100.00     0.00     189.28    1890.71        189.32       1890.71       3.86    2320.30  per
+TLS TX              1720.17     275.23    51.21    17.77     194.13    3778.72        204.01       3778.72       3.86    1362.38
+TLS RX               192.60      30.82     1.90     0.17     189.55     946.71        191.32        946.71       2.23     152.54
+TLS TX                 2.56       0.41      N/A      N/A     192.96     946.71        192.96        946.71       3.86       2.03
+I (96657) [DEBUG]: handle_packet: Received TCP packet, 349 bytes from 1.48.0.1
+I (97107) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (97107) [DEBUG]: parse_task: PARAMS = [E,3FE5D0BFDCA80CEF,3.990000009536743,938631,1,8,1.48.0.1,8888,B81F3FD0CC30,75CFB9150B60DD596A4F3719C0FC337EE6CB157B9AC30382482D61426CCA77F2]
+I (97337) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (97567) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (97567) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-938630
+I (100907) [DEBUG]: handle_packet: Received TCP packet, 938822 bytes from 1.48.0.1
+I (101387) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (106557) [DEBUG]: sign_and_send: Signed packet sent (938823 bytes)
+I (106557) [DEBUG]: handle_data: Block rows 0-938630 processed and WRITE sent
+I (107907) [DEBUG]: handle_packet: Received TCP packet, 188 bytes from 1.48.0.1
+I (108357) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (108577) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (108577) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX               212.68      34.03     1.89     0.24     189.72       2.70        191.48          2.70       2.23     168.44
+TASK Auth            441.50      70.64   100.00     0.36     189.67       2.70        193.86          2.70       3.86     349.67
+Allocation             0.02       0.00      N/A      N/A     189.67     930.71        189.67        930.71       3.86       0.01
+TLS TX                 2.73       0.44      N/A      N/A     193.27     930.71        193.27        930.71       3.86       2.16
+TLS TX                 1.40       0.22      N/A      N/A     193.09     930.71        193.54        930.71       3.86       1.11
+TLS RX              1874.24     299.88    61.26    13.15     189.32    1858.71        196.64       1858.71       2.23    1484.40
+Data Verify          476.62      76.26   100.00     0.00     189.28    1858.71        193.48       1858.71       3.86     377.48
+Data Copy             43.34       6.93      N/A      N/A     189.28    1858.71        189.28       1858.71       3.86      34.32
+Diffusion            215.61      34.50   100.00     0.00     189.28    1858.71        189.32       1858.71       3.86     170.76  Encrypt
+Chaotic             2883.44     461.35   100.00     0.12     189.28    1858.71        189.32       1858.71       3.86    2283.69  per
+TLS TX              1678.71     268.59    52.36    17.45     198.98    3714.72        202.40       3714.72       3.86    1329.54
+TLS RX               198.62      31.78     1.88     0.36     189.55     930.71        191.32        930.71       2.23     157.30
+TLS TX                 2.56       0.41      N/A      N/A     192.96     930.71        192.96        930.71       3.86       2.03
+I (133407) [DEBUG]: handle_packet: Received TCP packet, 350 bytes from 1.48.0.1
+I (133857) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (133857) [DEBUG]: parse_task: PARAMS = [E,3FED55633ABA79D7,3.990000009536743,958869,1,8,1.48.0.1,8888,B81F3FD0CC30,9B2BF0C737184C27E639E7DB3B23F3166B5DFD7F115B238144F2C9B0AC47DA34]
+I (134087) [DEBUG]: sign_and_send: Signed packet sent (339 bytes)
+I (134317) [DEBUG]: sign_and_send: Signed packet sent (191 bytes)
+I (134317) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-958868
+I (137657) [DEBUG]: handle_packet: Received TCP packet, 959061 bytes from 1.48.0.1
+I (138137) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (143437) [DEBUG]: sign_and_send: Signed packet sent (959062 bytes)
+I (143437) [DEBUG]: handle_data: Block rows 0-958868 processed and WRITE sent
+I (144657) [DEBUG]: handle_packet: Received TCP packet, 189 bytes from 1.48.0.1
+I (145107) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (145327) [DEBUG]: sign_and_send: Signed packet sent (182 bytes)
+I (145327) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX                98.61      15.78      N/A      N/A     189.69       2.70        191.45          2.70       2.23      78.10
+TASK Auth            442.75      70.84   100.00     0.65     189.64       2.70        193.83          2.70       3.86     350.66
+Allocation             0.02       0.00      N/A      N/A     189.64     946.71        189.64        946.71       3.86       0.01
+TLS TX                 2.63       0.42      N/A      N/A     193.24     946.71        193.24        946.71       3.86       2.08
+TLS TX                 1.33       0.21      N/A      N/A     193.05     946.71        193.50        946.71       3.86       1.06
+TLS RX              1759.79     281.57    66.16    14.80     189.29    1890.71        196.74       1890.71       2.23    1393.75
+Data Verify          477.19      76.35   100.00     0.00     189.25    1890.71        193.46       1890.71       3.86     377.94
+Data Copy             44.30       7.09      N/A      N/A     189.25    1890.71        189.25       1890.71       3.86      35.09
+Diffusion            219.47      35.12   100.00     0.00     189.25    1890.71        189.25       1890.71       3.86     173.82  Encrypt
+Chaotic             2947.16     471.55   100.00     0.00     189.25    1890.71        189.29       1890.71       3.86    2334.15  per
+TLS TX              1731.34     277.02    51.50    17.66     195.68    3778.72        202.36       3778.72       3.86    1371.22
+TLS RX                84.11      13.46      N/A      N/A     189.52     946.71        191.29        946.71       2.23      66.62
+TLS TX                 2.57       0.41      N/A      N/A     192.93     946.71        192.93        946.71       3.86       2.03
