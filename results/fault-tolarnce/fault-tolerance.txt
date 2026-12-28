@@ -1,0 +1,324 @@
+worker log
++-----------------+-----------------+-----------------+-----------------+
+| MAC             | IP              | Subnet          | Broadcast       |
++-----------------+-----------------+-----------------+-----------------+
+| 90E5B1CC22C8    | 1.48.0.4        | 255.255.0.0     | 1.48.255.255    |
++-----------------+-----------------+-----------------+-----------------+
+I (6264) [DEBUG]: mesh_task: crypto keys loaded (mac=90E5B1CC22C8)
+I (19814) [DEBUG]: handle_packet: Received UDP packet, 195 bytes from 1.48.0.1
+I (20254) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (20264) [DEBUG]: handle_discover: Authenticated DISCOVER from B81F3FD0CC30
+I (20264) wifi:<ba-add>idx:0 (ifx:0, b8:1f:3f:d0:cc:31), tid:0, ssn:0, winSize:64
+I (22664) [DEBUG]: itcp_connect: TLS connected 1.48.0.1:8888 (peer=B81F3FD0CC30)
+I (22884) [DEBUG]: sign_and_send: Signed packet sent (192 bytes)
+I (22884) [DEBUG]: send_alive: ALIVE sent successfully (session=3B6F67C726736F17F24870C587958025, task=-)
+I (22894) [DEBUG]: handle_discover: ALIVE sent to 1.48.0.1 (worker=90E5B1CC22C8)
+I (51764) [DEBUG]: handle_packet: Received TCP packet, 349 bytes from 1.48.0.1
+I (52214) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (52214) [DEBUG]: parse_task: PARAMS = [E,3FEB17C5DA73AEF1,3.990000009536743,986005,1,8,1.48.0.1,8888,B81F3FD0CC30,731071B9A768FFD7239532A1B89A30416D31AE69B3860CB8636E8554B19C7DAA]
+I (52444) [DEBUG]: sign_and_send: Signed packet sent (338 bytes)
+I (52674) [DEBUG]: sign_and_send: Signed packet sent (190 bytes)
+I (52674) [DEBUG]: handle_task: TASK 1 accepted, bytes 0-328668
+I (55764) [DEBUG]: handle_packet: Received TCP packet, 328860 bytes from 1.48.0.1
+I (56224) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (58134) [DEBUG]: sign_and_send: Signed packet sent (328861 bytes)
+I (58134) [DEBUG]: handle_data: Block rows 0-328668 processed and WRITE sent
+I (61014) [DEBUG]: handle_packet: Received TCP packet, 188 bytes from 1.48.0.1
+I (61464) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (61684) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (61684) [DEBUG]: handle_ok: TASK 1 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+DISCOVER Verify      439.48      70.32   100.00     0.11     148.66       2.70        152.82          2.70       2.63     348.07
+TLS Connect         2401.25     384.20    64.63     0.14     183.88       2.70        187.79          2.92       3.86    1901.79
+TLS TX                 1.41       0.23      N/A      N/A     192.78       2.70        193.23          2.70       3.86       1.12
+TLS RX               216.49      34.64     1.75     0.18     189.71       2.70        191.48          2.70       2.01     171.46
+TASK Auth            442.11      70.74   100.00     0.50     189.67       2.70        193.87          2.70       3.86     350.15
+Allocation             0.02       0.00      N/A      N/A     189.67     330.71        189.67        330.71       3.86       0.01
+TLS TX                 2.60       0.42      N/A      N/A     193.27     330.71        193.27        330.71       3.86       2.06
+TLS TX                 2.57       0.41      N/A      N/A     193.13     330.71        193.13        330.71       3.86       2.03
+TLS RX               623.09      99.69    63.78    13.23     189.32     658.71        196.63        658.71       2.23     493.49
+Data Verify          453.36      72.54   100.00     0.74     189.27     658.71        193.46        658.71       3.86     359.06
+Data Copy             14.77       2.36      N/A      N/A     189.27     658.71        189.27        658.71       3.86      11.69
+Diffusion             74.65      11.94      N/A      N/A     189.27     658.71        189.27        658.71       3.86      59.12  Encrypt
+Chaotic              874.82     139.97   100.00     0.56     189.27     658.71        189.32        658.71       3.86     692.85  sub
+TLS TX               683.20     109.31    42.43    14.68     195.72    1314.72        202.39       1314.72       3.86     541.10
+TLS RX               251.41      40.23     1.51     0.17     189.55     330.71        191.32        330.71       2.23     199.12
+TLS TX                 2.23       0.36      N/A      N/A     192.95     330.71        192.95        330.71       3.86       1.77
+I (82514) [DEBUG]: handle_packet: Received TCP packet, 355 bytes from 1.48.0.1
+I (82964) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (82964) [DEBUG]: parse_task: PARAMS = [E,3FE15F44F6BE6D80,3.990000009536743,986005,1,8,1.48.0.1,8888,B81F3FD0CC30,731071B9A768FFD7239532A1B89A30416D31AE69B3860CB8636E8554B19C7DAA]
+I (83194) [DEBUG]: sign_and_send: Signed packet sent (343 bytes)
+I (83424) [DEBUG]: sign_and_send: Signed packet sent (195 bytes)
+I (83424) [DEBUG]: handle_task: TASK 2 accepted, bytes 328669-657337
+I (85434) [DEBUG]: handle_packet: Received TCP packet, 328866 bytes from 1.48.0.1
+I (85894) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (87684) [DEBUG]: sign_and_send: Signed packet sent (328866 bytes)
+I (87684) [DEBUG]: handle_data: Block rows 328669-657337 processed and WRITE sent
+I (89014) [DEBUG]: handle_packet: Received TCP packet, 194 bytes from 1.48.0.1
+I (89464) [DEBUG]: verify_signed: Signature verified for B81F3FD0CC30
+I (89684) [DEBUG]: sign_and_send: Signed packet sent (181 bytes)
+I (89684) [DEBUG]: handle_ok: TASK 2 completed, DONE sent to Master
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS RX               247.46      39.59     1.63     0.23     189.71       2.70        191.48          2.70       2.23     195.99
+TASK Auth            441.43      70.63   100.00     0.32     189.66       2.70        193.86          2.70       3.86     349.61
+Allocation             0.02       0.00      N/A      N/A     189.66     330.71        189.66        330.71       3.86       0.01
+TLS TX                 2.64       0.42      N/A      N/A     193.29     330.71        193.29        330.71       3.86       2.09
+TLS TX                 1.41       0.23      N/A      N/A     193.08     330.71        193.53        330.71       3.86       1.11
+TLS RX               597.63      95.62    66.88    14.29     189.32     658.71        197.01        658.71       2.23     473.32
+Data Verify          454.65      72.75   100.00     0.00     189.27     658.71        193.46        658.71       3.86     360.09
+Data Copy             14.88       2.38      N/A      N/A     189.27     658.71        189.27        658.71       3.86      11.78
+Diffusion             74.57      11.93      N/A      N/A     189.27     658.71        189.27        658.71       3.86      59.06  Encrypt
+Chaotic              874.14     139.86   100.00     0.48     189.27     658.71        189.32        658.71       3.86     692.32  sub
+TLS TX               560.20      89.63    54.59    18.10     195.72    1314.72        202.38       1314.72       3.86     443.68
+TLS RX                91.65      14.66      N/A      N/A     189.55     330.71        191.32        330.71       2.23      72.59
+TLS TX                 2.57       0.41      N/A      N/A     192.96     330.71        192.96        330.71       3.86       2.03
+
+
+
+Master log
++-------+------------+-----------------+-----------------+
+| RSSI  | Interface  | IP Address      | Broadcast       |
++-------+------------+-----------------+-----------------+
+| -56   | STA        | 192.168.0.169   | 192.168.0.255   |
+| 0     | AP         | 1.48.0.1        | 1.48.255.255    |
++-------+------------+-----------------+-----------------+
+I (9243) [DEBUG]: mesh_task: crypto keys loaded (mac=B81F3FD0CC30)
+W (14243) [DEBUG]: mesh_task: Time synchronized
+I (14553) [DEBUG]: camera_power_init: Camera power initialized
+I (14553) s3 ll_cam: DMA Channel=0
+I (14563) ov3640: Mismatch PID=0x5640
+I (14563) ov3660: Mismatch PID=0x5640
+I (14563) camera: Camera PID=0x5640 VER=0x00 MIDL=0x00 MIDH=0x00
+I (14563) camera: Detected OV5640 camera
+I (14563) camera: Detected camera at address=0x3c
+I (15253) s3 ll_cam: node_size: 3840, nodes_per_line: 1, lines_per_node: 24
+I (15253) s3 ll_cam: dma_half_buffer_min:  3840, dma_half_buffer:  3840, lines_per_half_buffer: 24, dma_buffer_size: 30720
+I (15273) ov5640: Set PLL: bypass: 0, multiplier: 20, sys_div: 1, pre_div: 1, root_2x: 0, pclk_root_div: 1, pclk_manual: 1, pclk_div: 8
+I (15273) ov5640: Calculated XVCLK: 16000000 Hz, REFIN: 16000000 Hz, VCO: 320000000 Hz, PLL_CLK: 128000000 Hz, SYSCLK: 32000000 Hz, PCLK: 8000000 Hz
+I (15303) [DEBUG]: camera_init: Camera initialized successfully
+I (15503) [DEBUG]: camera_set_mode: Camera mode changed: ESP_OK
+I (17503) [DEBUG]: camera_wait_for_change: Waiting for scene change
+I (18003) wifi:new:<1,0>, old:<1,0>, ap:<1,0>, sta:<1,0>, prof:1, snd_ch_cfg:0x0
+I (18003) wifi:station: 90:e5:b1:cc:62:bc join, AID=1, bgn, 20
+I (18003) [DEBUG]: AP client accepted - STA is ready
+I (18043) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 1.48.0.2
+I (26163) wifi:new:<1,0>, old:<1,0>, ap:<1,0>, sta:<1,0>, prof:1, snd_ch_cfg:0x0
+I (26163) wifi:station: 90:e5:b1:cd:7e:88 join, AID=2, bgn, 20
+I (26163) [DEBUG]: AP client accepted - STA is ready
+I (26193) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 1.48.0.3
+I (34743) wifi:new:<1,0>, old:<1,0>, ap:<1,0>, sta:<1,0>, prof:1, snd_ch_cfg:0x0
+I (34743) wifi:station: 90:e5:b1:cc:22:c8 join, AID=3, bgn, 20
+I (34743) [DEBUG]: AP client accepted - STA is ready
+I (34773) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 1.48.0.4
+I (48003) [DEBUG]: camera_wait_for_change: Changed pixels=9.97%
+I (48003) [DEBUG]: camera_wait_for_change: Scene change detected (9.97%)
+I (48003) [DEBUG]: camera_deinit: Camera deinitialized
+I (48403) [DEBUG]: camera_power_init: Camera power initialized
+I (48403) s3 ll_cam: DMA Channel=0
+I (48413) ov3640: Mismatch PID=0x5640
+I (48413) ov3660: Mismatch PID=0x5640
+I (48413) camera: Camera PID=0x5640 VER=0x00 MIDL=0x00 MIDH=0x00
+I (48413) camera: Detected OV5640 camera
+I (48413) camera: Detected camera at address=0x3c
+I (49113) ov5640: Set PLL: bypass: 0, multiplier: 160, sys_div: 4, pre_div: 2, root_2x: 0, pclk_root_div: 2, pclk_manual: 1, pclk_div: 4
+I (49113) ov5640: Calculated XVCLK: 16000000 Hz, REFIN: 8000000 Hz, VCO: 1280000000 Hz, PLL_CLK: 128000000 Hz, SYSCLK: 32000000 Hz, PCLK: 8000000 Hz
+I (49143) [DEBUG]: camera_init: Camera initialized successfully
+I (49343) [DEBUG]: camera_set_mode: Camera mode changed: ESP_OK
+I (49613) [DEBUG]: camera_capture: JPEG captured (2560x1920, 986005 bytes)
+I (49663) [DEBUG]: camera_deinit: Camera deinitialized
+I (49663) [DEBUG]: image_prepare: Image prepared (986005 bytes)
+I (49703) [DEBUG]: image_calculate_sha256: SHA-256 calculated
+I (49713) [DEBUG]: chaotic_generate_parameters: Chaotic parameters derived
+I (49943) [DEBUG]: send_discover: DISCOVER sent to 1.48.255.255 (master=B81F3FD0CC30, session=3B6F67C726736F17F24870C587958025)
+W (49943) [DEBUG]: discover_workers: Discovery timeout=30000 ms
+I (50823) wifi:<ba-add>idx:2 (ifx:1, 90:e5:b1:cc:22:c8), tid:0, ssn:0, winSize:64
+I (50843) wifi:<ba-add>idx:3 (ifx:1, 90:e5:b1:cc:62:bc), tid:0, ssn:0, winSize:64
+I (50853) wifi:<ba-add>idx:4 (ifx:1, 90:e5:b1:cd:7e:88), tid:0, ssn:0, winSize:64
+I (54343) [DEBUG]: tls_server_task: TLS client from 1.48.0.4
+I (54353) [DEBUG]: handle_packet: Received TCP packet, 192 bytes from 1.48.0.4
+I (55253) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (55253) [DEBUG]: worker_register: Worker 90E5B1CC22C8 registered, IP=1.48.0.4, fd=56
+I (55253) [DEBUG]: handle_alive: Authenticated ALIVE from 90E5B1CC22C8 (IP=1.48.0.4, fd=56, session=3B6F67C726736F17F24870C587958025, task=-, seq=1, index=0)
+I (57933) [DEBUG]: tls_server_task: TLS client from 1.48.0.2
+I (57943) [DEBUG]: handle_packet: Received TCP packet, 192 bytes from 1.48.0.2
+I (58873) [DEBUG]: verify_signed: Signature verified for 90E5B1CC62BC
+I (58873) [DEBUG]: worker_register: Worker 90E5B1CC62BC registered, IP=1.48.0.2, fd=57
+I (58873) [DEBUG]: handle_alive: Authenticated ALIVE from 90E5B1CC62BC (IP=1.48.0.2, fd=57, session=3B6F67C726736F17F24870C587958025, task=-, seq=1, index=1)
+I (61513) [DEBUG]: tls_server_task: TLS client from 1.48.0.3
+I (61513) [DEBUG]: handle_packet: Received TCP packet, 192 bytes from 1.48.0.3
+I (62003) [DEBUG]: verify_signed: Signature verified for 90E5B1CD7E88
+I (62003) [DEBUG]: worker_register: Worker 90E5B1CD7E88 registered, IP=1.48.0.3, fd=58
+I (62003) [DEBUG]: handle_alive: Authenticated ALIVE from 90E5B1CD7E88 (IP=1.48.0.3, fd=58, session=3B6F67C726736F17F24870C587958025, task=-, seq=1, index=2)
+I (80013) [DEBUG]: discover_workers: Discovered 3 workers
+I (80013) [DEBUG]: scheduler_run: Workers=3, block size=328669 bytes
+I (80013) [DEBUG]: image_split: Image split into 3 blocks, block size=328669
+I (80043) [DEBUG]: image_allocate_encrypted: Encrypted image allocated (986198 bytes)
+I (81833) [DEBUG]: blocks_init: Initialized 3 blocks
+W (81833) [DEBUG]: assign_block: Block=1 IV=0.8466519610060158 Mask=731071B9A768FFD7239532A1B89A30416D31AE69B3860CB8636E8554B19C7DAA
+I (81833) [DEBUG]: block_assign: Block=1 assigned to worker=0, attempt=1
+I (82073) [DEBUG]: sign_and_send: Signed packet sent (349 bytes)
+I (82073) [DEBUG]: send_task: TASK 1 sent to 90E5B1CC22C8
+W (82073) [DEBUG]: assign_block: Block=2 IV=0.5428795642105086 Mask=731071B9A768FFD7239532A1B89A30416D31AE69B3860CB8636E8554B19C7DAA
+I (82083) [DEBUG]: block_assign: Block=2 assigned to worker=1, attempt=1
+I (82323) [DEBUG]: sign_and_send: Signed packet sent (354 bytes)
+I (82333) [DEBUG]: send_task: TASK 2 sent to 90E5B1CC62BC
+W (82333) [DEBUG]: assign_block: Block=3 IV=0.9920815676089222 Mask=731071B9A768FFD7239532A1B89A30416D31AE69B3860CB8636E8554B19C7DAA
+I (82343) [DEBUG]: block_assign: Block=3 assigned to worker=2, attempt=1
+I (82573) [DEBUG]: sign_and_send: Signed packet sent (354 bytes)
+I (82573) [DEBUG]: send_task: TASK 3 sent to 90E5B1CD7E88
+I (83133) [DEBUG]: handle_packet: Received TCP packet, 338 bytes from 1.48.0.4
+I (83603) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (83603) [DEBUG]: block_accept: Block=1 accepted
+I (83603) [DEBUG]: handle_accept: Block 1 accepted by 90E5B1CC22C8
+I (83613) [DEBUG]: handle_packet: Received TCP packet, 343 bytes from 1.48.0.3
+I (84093) [DEBUG]: verify_signed: Signature verified for 90E5B1CD7E88
+I (84093) [DEBUG]: block_accept: Block=3 accepted
+I (84093) [DEBUG]: handle_accept: Block 3 accepted by 90E5B1CD7E88
+I (84103) [DEBUG]: handle_packet: Received TCP packet, 343 bytes from 1.48.0.2
+I (84573) [DEBUG]: verify_signed: Signature verified for 90E5B1CC62BC
+I (84573) [DEBUG]: block_accept: Block=2 accepted
+I (84573) [DEBUG]: handle_accept: Block 2 accepted by 90E5B1CC62BC
+I (84573) [DEBUG]: handle_packet: Received TCP packet, 190 bytes from 1.48.0.4
+I (85043) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (86303) [DEBUG]: sign_and_send: Signed packet sent (328860 bytes)
+I (86303) [DEBUG]: send_data: DATA sent successfully (session=3B6F67C726736F17F24870C587958025, rows=0-328668, data=328669 bytes)
+I (86303) [DEBUG]: handle_read: Block 1 sent to 90E5B1CC22C8 (328669 bytes)
+I (86313) [DEBUG]: handle_packet: Received TCP packet, 195 bytes from 1.48.0.2
+I (86773) [DEBUG]: verify_signed: Signature verified for 90E5B1CC62BC
+I (87823) [DEBUG]: sign_and_send: Signed packet sent (328865 bytes)
+I (87823) [DEBUG]: send_data: DATA sent successfully (session=3B6F67C726736F17F24870C587958025, rows=328669-657337, data=328669 bytes)
+I (87833) [DEBUG]: handle_read: Block 2 sent to 90E5B1CC62BC (328669 bytes)
+I (87843) [DEBUG]: handle_packet: Received TCP packet, 195 bytes from 1.48.0.3
+I (88763) [DEBUG]: verify_signed: Signature verified for 90E5B1CD7E88
+I (90083) [DEBUG]: sign_and_send: Signed packet sent (328863 bytes)
+I (90083) [DEBUG]: send_data: DATA sent successfully (session=3B6F67C726736F17F24870C587958025, rows=657338-986004, data=328667 bytes)
+I (90083) [DEBUG]: handle_read: Block 3 sent to 90E5B1CD7E88 (328667 bytes)
+I (90093) [DEBUG]: handle_packet: Received TCP packet, 328861 bytes from 1.48.0.4
+I (90753) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (90773) [DEBUG]: block_written: Block=1 written
+I (91003) [DEBUG]: sign_and_send: Signed packet sent (188 bytes)
+I (91003) [DEBUG]: send_ok: OK sent successfully (session=3B6F67C726736F17F24870C587958025, rows=0-328668)
+I (91003) [DEBUG]: handle_write: Block 1 written (328669 bytes), OK sent
+I (91013) [DEBUG]: handle_packet: Received TCP packet, 328866 bytes from 1.48.0.2
+I (91493) [DEBUG]: verify_signed: Signature verified for 90E5B1CC62BC
+I (91513) [DEBUG]: block_written: Block=2 written
+I (91743) [DEBUG]: sign_and_send: Signed packet sent (193 bytes)
+I (91743) [DEBUG]: send_ok: OK sent successfully (session=3B6F67C726736F17F24870C587958025, rows=328669-657337)
+I (91753) [DEBUG]: handle_write: Block 2 written (328669 bytes), OK sent
+I (92353) [DEBUG]: handle_packet: Received TCP packet, 181 bytes from 1.48.0.4
+I (92833) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (92833) [DEBUG]: block_complete: Block=1 completed
+I (92833) [DEBUG]: handle_done: Block 1 completed by 90E5B1CC22C8
+I (92843) [DEBUG]: handle_packet: Received TCP packet, 328864 bytes from 1.48.0.3
+I (93313) [DEBUG]: verify_signed: Signature verified for 90E5B1CD7E88
+I (93333) [DEBUG]: block_written: Block=3 written
+I (93563) [DEBUG]: sign_and_send: Signed packet sent (194 bytes)
+I (93563) [DEBUG]: send_ok: OK sent successfully (session=3B6F67C726736F17F24870C587958025, rows=657338-986004)
+I (93563) [DEBUG]: handle_write: Block 3 written (328667 bytes), OK sent
+I (94913) [DEBUG]: handle_packet: Received TCP packet, 181 bytes from 1.48.0.3
+I (95373) [DEBUG]: verify_signed: Signature verified for 90E5B1CD7E88
+I (95373) [DEBUG]: block_complete: Block=3 completed
+I (95373) [DEBUG]: handle_done: Block 3 completed by 90E5B1CD7E88
+W (112183) [DEBUG]: block_requeue: Block=2 returned to pending
+I (112183) [DEBUG]: worker_disconnect: Worker 90E5B1CC62BC marked disconnected
+W (112183) [DEBUG]: assign_block: Block=2 IV=0.5428795642105086 Mask=731071B9A768FFD7239532A1B89A30416D31AE69B3860CB8636E8554B19C7DAA
+I (112193) [DEBUG]: block_assign: Block=2 assigned to worker=0, attempt=2
+I (112433) [DEBUG]: sign_and_send: Signed packet sent (355 bytes)
+I (112433) [DEBUG]: send_task: TASK 2 sent to 90E5B1CC22C8
+I (113853) [DEBUG]: handle_packet: Received TCP packet, 343 bytes from 1.48.0.4
+I (114313) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (114313) [DEBUG]: block_accept: Block=2 accepted
+I (114313) [DEBUG]: handle_accept: Block 2 accepted by 90E5B1CC22C8
+I (114363) [DEBUG]: handle_packet: Received TCP packet, 195 bytes from 1.48.0.4
+I (114823) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (115983) [DEBUG]: sign_and_send: Signed packet sent (328866 bytes)
+I (115993) [DEBUG]: send_data: DATA sent successfully (session=3B6F67C726736F17F24870C587958025, rows=328669-657337, data=328669 bytes)
+I (115993) [DEBUG]: handle_read: Block 2 sent to 90E5B1CC22C8 (328669 bytes)
+I (118263) [DEBUG]: handle_packet: Received TCP packet, 328866 bytes from 1.48.0.4
+I (118733) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (118753) [DEBUG]: block_written: Block=2 written
+I (118983) [DEBUG]: sign_and_send: Signed packet sent (194 bytes)
+I (118983) [DEBUG]: send_ok: OK sent successfully (session=3B6F67C726736F17F24870C587958025, rows=328669-657337)
+I (118983) [DEBUG]: handle_write: Block 2 written (328669 bytes), OK sent
+I (120503) [DEBUG]: handle_packet: Received TCP packet, 181 bytes from 1.48.0.4
+I (120973) [DEBUG]: verify_signed: Signature verified for 90E5B1CC22C8
+I (120973) [DEBUG]: block_complete: Block=2 completed
+I (120973) [DEBUG]: handle_done: Block 2 completed by 90E5B1CC22C8
+I (120973) [DEBUG]: blocks_all_completed: All 3 blocks completed
+I (120983) [DEBUG]: execute_blocks: All blocks completed
+I (120983) [DEBUG]: metadata_serialize: Metadata serialized (100 bytes)
+I (121443) [DEBUG]: metadata_encrypt: Encrypted metadata generated (193 bytes)
+I (121443) [DEBUG]: image_write_metadata: Metadata written (193 bytes)
+W (121443) [DEBUG]: itcp_connect: Free internal heap=175163, largest block=98292
+I (121463) wifi:<ba-add>idx:1 (ifx:0, 6c:26:36:af:73:0c), tid:0, ssn:5, winSize:64
+I (123103) [DEBUG]: itcp_connect: TLS connected 192.168.0.21:9000 (peer=C809A89B576C)
+I (125703) [DEBUG]: sign_and_send: Signed packet sent (986406 bytes)
+I (125713) [DEBUG]: send_store: STORE sent successfully (session=3B6F67C726736F17F24870C587958025, file=20261222-051921.jpg.enc, data=986198 bytes)
+I (126373) [DEBUG]: handle_packet: Received TCP packet, 179 bytes from 192.168.0.21
+W (126373) [DEBUG]: tls_recv_exact: esp_tls_conn_read=0
+W (126383) [DEBUG]: tls_rx_task: fd=59 tls_rx_task exiting
+
+Operation          Time(ms)  Cycles(M)  CPU0(%)  CPU1(%)  SRAM(KiB) PSRAM(KiB)   SRAM-P(KiB)  PSRAM-P(KiB) Stack(KiB)  Est.E(mJ)  Extra
+---------------------------------------------------------------------------------------------------------------------------------------------------
+TLS Server HS       3507.85     561.26    45.32     2.40     165.45    1007.36        170.74       1011.52       3.63    2778.22  
+TLS RX                 1.48       0.24      N/A      N/A     175.51    1008.52        177.42       1008.52       2.15       1.18   [Shared peak]
+TLS Server HS       3588.65     574.18    59.00     1.20     175.44    1033.93        178.98       1038.08       3.63    2842.21   [Shared peak]
+TLS RX                 9.43        N/A      N/A      N/A     185.48    1035.42        187.21       1051.71       2.14       7.47   [Shared peak]
+TLS Server HS       3574.32     571.89    59.81     0.99     185.82    1061.90        190.70       1066.06       3.63    2830.86   [Shared peak]
+TLS RX                 1.32       0.21      N/A      N/A     192.89    1061.90        194.63       1061.90       2.14       1.04  
+TLS TX                 3.56       0.57      N/A      N/A     196.21    2038.18        196.21       2038.18       3.97       2.82  
+TLS TX                 3.56       0.57      N/A      N/A     197.77    2038.18        197.77       2038.18       3.98       2.82  
+TLS TX                 3.60       0.58      N/A      N/A     199.58    2038.18        199.58       2038.18       3.98       2.85  
+TLS RX               126.68      20.27     4.30     3.72     192.83    2038.18        199.42       2038.18       2.15     100.33  
+TLS RX                29.28       4.68      N/A      N/A     194.22    2039.95        195.99       2042.35       2.14      23.19   [Shared peak]
+TLS RX               128.18      20.51    92.63     4.79     193.85    2038.93        196.98       2042.35       2.14     101.52   [Shared peak]
+TLS RX               414.00      66.24    97.72     3.05     193.64    2038.93        196.98       2042.35       2.15     327.89   [Shared peak]
+TLS RX               411.48      65.84    99.51     1.24     195.26    2039.63        198.05       2042.39       2.14     325.89   [Shared peak]
+TLS RX               397.18      63.55    99.50     0.85     193.53    2039.77        198.05       2042.39       2.14     314.56   [Shared peak]
+TLS TX               987.14     157.94    61.95    17.97     196.29    2694.19        207.79       2694.19       3.98     781.82  
+TLS TX               779.54     124.73    77.09    23.96     196.05    2694.19        207.55       2694.19       3.98     617.39  
+TLS RX               680.55     108.89   100.00    99.40     192.69    2368.79        203.36       2370.35       2.23     539.00  
+TLS TX              1038.97     166.24    76.49    57.57     203.26    3350.20        209.57       3350.20       3.98     822.87   [Shared peak]
+TLS RX               837.74     134.04    98.28    94.09     192.46    2695.92        209.57       3350.20       2.30     663.49   [Shared peak]
+TLS TX                 3.52       0.56      N/A      N/A     196.05    2694.19        196.05       2694.19       3.98       2.78  
+TLS TX                 3.53       0.57      N/A      N/A     197.62    2366.19        197.62       2366.19       3.98       2.79  
+TLS RX               105.30      16.85   100.00    28.14     198.12    2366.19        208.49       2366.19       2.23      83.40   [Shared peak]
+TLS RX               602.66      96.43    99.78    26.70     196.06    2367.63        208.49       2367.68       2.30     477.31   [Shared peak]
+TLS TX                 3.53       0.57      N/A      N/A     199.66    2366.19        199.66       2366.19       3.98       2.80  
+TLS RX               137.86      22.06     4.34     1.36     196.06    2038.18        197.84       2038.18       2.30     109.19  
+TLS TX                 3.56       0.57      N/A      N/A     199.34    2038.18        199.34       2038.18       3.98       2.82  
+TLS RX                96.30      15.41      N/A      N/A     195.98    2038.18        197.75       2038.18       2.23      76.27  
+TLS RX                 1.29       0.21      N/A      N/A     196.07    2038.18        197.81       2038.18       2.23       1.02  
+TLS TX               896.35     143.42    67.12    21.11     199.21    2694.19        212.56       2694.19       3.98     709.91  
+TLS RX               558.75      89.40    37.95    97.61     195.61    2366.19        206.52       2366.19       2.31     442.53  
+TLS TX                 3.52       0.56      N/A      N/A     199.18    2366.19        199.18       2366.19       3.98       2.79  
+TLS RX               264.10      42.26     2.27     1.36     195.82    2038.18        197.80       2038.18       2.31     209.16  
+TLS Connect         1647.46     263.59    98.81     0.15     202.62    2066.35        206.69       2070.31       4.31    1304.79  
+TLS TX              2234.02     357.44    78.73    18.52     211.34    4018.98        223.67       4018.98       4.31    1769.35  
+TLS RX                 0.02       0.00      N/A      N/A     208.22    2066.98        208.22       2066.98       2.28       0.02  
+I (126923) [DEBUG]: verify_signed: Signature verified for C809A89B576C
+I (126933) [DEBUG]: store_reply: Server result ESP_OK
+I (126933) [DEBUG]: handle_ok: Image storage confirmed by C809A89B576C
+I (126933) [DEBUG]: upload_image: STORE result ESP_OK
+I (126943) [DEBUG]: blocks_reset: Block table released
+I (126973) [DEBUG]: image_reset: Image resources released
+I (126973) [DEBUG]: scheduler_run: Operation finished: ESP_OK
+I (126973) [DEBUG]: mesh_task: Scheduler finished: ESP_OK
+I (128273) [DEBUG]: camera_power_init: Camera power initialized
+I (128273) s3 ll_cam: DMA Channel=1
+I (128283) ov3640: Mismatch PID=0x5640
+I (128283) ov3660: Mismatch PID=0x5640
+I (128283) camera: Camera PID=0x5640 VER=0x00 MIDL=0x00 MIDH=0x00
+I (128283) camera: Detected OV5640 camera
+I (128283) camera: Detected camera at address=0x3c
+I (128973) s3 ll_cam: node_size: 3840, nodes_per_line: 1, lines_per_node: 24
+I (128973) s3 ll_cam: dma_half_buffer_min:  3840, dma_half_buffer:  3840, lines_per_half_buffer: 24, dma_buffer_size: 30720
+I (128993) ov5640: Set PLL: bypass: 0, multiplier: 20, sys_div: 1, pre_div: 1, root_2x: 0, pclk_root_div: 1, pclk_manual: 1, pclk_div: 8
+I (128993) ov5640: Calculated XVCLK: 16000000 Hz, REFIN: 16000000 Hz, VCO: 320000000 Hz, PLL_CLK: 128000000 Hz, SYSCLK: 32000000 Hz, PCLK: 8000000 Hz
+I (129023) [DEBUG]: camera_init: Camera initialized successfully
+I (129223) [DEBUG]: camera_set_mode: Camera mode changed: ESP_OK
+I (131223) [DEBUG]: camera_wait_for_change: Waiting for scene change
